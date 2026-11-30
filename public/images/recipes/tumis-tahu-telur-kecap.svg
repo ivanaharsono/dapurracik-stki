@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Tumis Tahu Telur Kecap Pedas Manis">
+  <rect width="800" height="600" fill="#F5ECE4"/>
+  <rect x="24" y="24" width="752" height="552" rx="18" fill="none" stroke="#DDD5C9" stroke-width="2"/>
+  
+        <!-- Skillet handle -->
+        <rect x="572" y="286" width="160" height="36" rx="18" fill="#1C1917"/>
+        <circle cx="705" cy="304" r="7" fill="#FAF7F2"/>
+        <!-- Cast iron skillet -->
+        <circle cx="380" cy="304" r="204" fill="#2A2623" stroke="#1C1917" stroke-width="6"/>
+        <circle cx="380" cy="304" r="176" fill="#3D3732"/>
+        <!-- Savory glazed pieces -->
+        <rect x="275" y="220" width="66" height="58" rx="12" fill="#D49A5A" stroke="#1C1917" stroke-width="3.5" transform="rotate(-10 308 249)"/>
+        <rect x="380" y="210" width="64" height="56" rx="12" fill="#C98A49" stroke="#1C1917" stroke-width="3.5" transform="rotate(14 412 238)"/>
+        <rect x="330" y="315" width="68" height="58" rx="12" fill="#DC9F5B" stroke="#1C1917" stroke-width="3.5" transform="rotate(-6 364 344)"/>
+        <rect x="435" y="295" width="60" height="54" rx="12" fill="#C48241" stroke="#1C1917" stroke-width="3.5" transform="rotate(18 465 322)"/>
+        <!-- Chili & scallion ribbons -->
+        <ellipse cx="354" cy="282" rx="34" ry="12" fill="#1B6B44" transform="rotate(-24 354 282)"/>
+        <ellipse cx="428" cy="378" rx="30" ry="11" fill="#1B6B44" transform="rotate(20 428 378)"/>
+        <ellipse cx="290" cy="336" rx="28" ry="11" fill="#B84323" transform="rotate(32 290 336)"/>
+        <ellipse cx="456" cy="252" rx="22" ry="9" fill="#B84323" transform="rotate(-18 456 252)"/>
+        <circle cx="382" cy="304" r="9" fill="#FAF7F2" opacity="0.8"/>
+      
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Nasi Goreng Kampung Bawang Merah">
+  <rect width="800" height="600" fill="#F3EFE7"/>
+  <rect x="24" y="24" width="752" height="552" rx="18" fill="none" stroke="#DDD5C9" stroke-width="2"/>
+  
+        <!-- Linen napkin corner -->
+        <rect x="148" y="130" width="504" height="350" rx="24" fill="#EAE1D3"/>
+        <!-- Stoneware plate -->
+        <circle cx="400" cy="305" r="196" fill="#FAF7F2" stroke="#1C1917" stroke-width="5"/>
+        <circle cx="400" cy="305" r="162" fill="#F2ECE2"/>
+        <!-- Mound of warm rice -->
+        <circle cx="378" cy="300" r="118" fill="#FFFDF9" stroke="#1C1917" stroke-width="4"/>
+        <!-- Aromatic herbs & shallots -->
+        <ellipse cx="352" cy="264" rx="22" ry="10" fill="#A06236" transform="rotate(-20 352 264)"/>
+        <ellipse cx="404" cy="280" rx="20" ry="9" fill="#A06236" transform="rotate(15 404 280)"/>
+        <ellipse cx="370" cy="322" rx="24" ry="10" fill="#1B6B44" transform="rotate(-12 370 322)"/>
+        <!-- Side garnish & chili -->
+        <circle cx="486" cy="338" r="34" fill="#B84323" stroke="#1C1917" stroke-width="3.5"/>
+        <circle cx="478" cy="244" r="24" fill="#1B6B44" stroke="#1C1917" stroke-width="3.5"/>
+        <circle cx="478" cy="244" r="10" fill="#D4EBD9"/>
+      
+</svg>

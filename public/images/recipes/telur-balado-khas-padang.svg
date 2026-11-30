@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Telur Rebus Balado Merah Padang">
+  <rect width="800" height="600" fill="#F6EFE1"/>
+  <rect x="24" y="24" width="752" height="552" rx="18" fill="none" stroke="#DDD5C9" stroke-width="2"/>
+  
+        <!-- Skillet handle -->
+        <rect x="572" y="286" width="160" height="36" rx="18" fill="#1C1917"/>
+        <!-- Pan -->
+        <circle cx="380" cy="304" r="202" fill="#23201D" stroke="#1C1917" stroke-width="6"/>
+        <circle cx="380" cy="304" r="176" fill="#35302B"/>
+        <!-- Golden egg base -->
+        <path d="M250 284 C242 222, 336 178, 412 198 C490 218, 526 286, 496 356 C468 420, 350 442, 286 392 C240 356, 254 316, 250 284 Z" fill="#F4C753" stroke="#1C1917" stroke-width="4"/>
+        <!-- Yolk & tomato/chili accents -->
+        <circle cx="352" cy="296" r="42" fill="#E58B28" stroke="#1C1917" stroke-width="3.5"/>
+        <circle cx="436" cy="330" r="34" fill="#B84323" stroke="#1C1917" stroke-width="3.5"/>
+        <!-- Scallions -->
+        <circle cx="316" cy="356" r="10" fill="#1B6B44"/>
+        <circle cx="408" cy="242" r="11" fill="#1B6B44"/>
+        <circle cx="448" cy="272" r="9" fill="#1B6B44"/>
+        <circle cx="368" cy="376" r="9" fill="#1B6B44"/>
+      
+</svg>

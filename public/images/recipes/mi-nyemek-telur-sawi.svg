@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Mi Nyemek Telur Sawi Pedas">
+  <rect width="800" height="600" fill="#F4EBE3"/>
+  <rect x="24" y="24" width="752" height="552" rx="18" fill="none" stroke="#DDD5C9" stroke-width="2"/>
+  
+        <!-- Chopsticks resting on rim -->
+        <line x1="168" y1="158" x2="642" y2="118" stroke="#5E4532" stroke-width="11" stroke-linecap="round"/>
+        <line x1="176" y1="184" x2="646" y2="152" stroke="#785940" stroke-width="11" stroke-linecap="round"/>
+        <!-- Deep noodle bowl -->
+        <circle cx="400" cy="332" r="192" fill="#FAF7F2" stroke="#1C1917" stroke-width="5"/>
+        <circle cx="400" cy="332" r="168" fill="#8C4E2B"/>
+        <!-- Noodle waves -->
+        <path d="M262 320 C310 270, 355 365, 410 312 C465 260, 505 352, 540 318" fill="none" stroke="#F4D38B" stroke-width="16" stroke-linecap="round"/>
+        <path d="M270 364 C320 314, 370 402, 424 352 C474 304, 512 384, 534 360" fill="none" stroke="#EBC472" stroke-width="14" stroke-linecap="round"/>
+        <path d="M288 278 C340 238, 390 316, 444 274 C480 246, 510 282, 524 274" fill="none" stroke="#F8DE9F" stroke-width="13" stroke-linecap="round"/>
+        <!-- Leafy greens & chili -->
+        <ellipse cx="326" cy="266" rx="42" ry="20" fill="#1B6B44" stroke="#1C1917" stroke-width="3.5" transform="rotate(-18 326 266)"/>
+        <circle cx="468" cy="366" r="32" fill="#FFFDF8" stroke="#1C1917" stroke-width="3.5"/>
+        <circle cx="468" cy="366" r="15" fill="#B84323"/>
+      
+</svg>

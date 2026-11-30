@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Salad Tuna Timun Jeruk Nipis">
+  <rect width="800" height="600" fill="#EDF3EC"/>
+  <rect x="24" y="24" width="752" height="552" rx="18" fill="none" stroke="#DDD5C9" stroke-width="2"/>
+  
+        <!-- Fresh ceramic bowl -->
+        <circle cx="400" cy="304" r="196" fill="#FAF7F2" stroke="#1C1917" stroke-width="5"/>
+        <circle cx="400" cy="304" r="168" fill="#E7F0E6"/>
+        <!-- Crisp greens & vegetables -->
+        <ellipse cx="330" cy="268" rx="64" ry="38" fill="#2A7C50" stroke="#1C1917" stroke-width="3.5" transform="rotate(-22 330 268)"/>
+        <ellipse cx="462" cy="272" rx="60" ry="36" fill="#1B6B44" stroke="#1C1917" stroke-width="3.5" transform="rotate(24 462 272)"/>
+        <ellipse cx="368" cy="356" rx="68" ry="38" fill="#3B8E60" stroke="#1C1917" stroke-width="3.5" transform="rotate(8 368 356)"/>
+        <!-- Tomato / fruit & protein slices -->
+        <circle cx="458" cy="348" r="42" fill="#1B6B44" stroke="#1C1917" stroke-width="3.5"/>
+        <circle cx="458" cy="348" r="24" fill="#F5B29E"/>
+        <circle cx="394" cy="284" r="36" fill="#FFFDF8" stroke="#1C1917" stroke-width="3.5"/>
+        <circle cx="394" cy="284" r="16" fill="#E8A938"/>
+        <!-- Lime wedge -->
+        <path d="M276 340 A52 52 0 0 1 348 394 Z" fill="#84B84A" stroke="#1C1917" stroke-width="3.5"/>
+      
+</svg>

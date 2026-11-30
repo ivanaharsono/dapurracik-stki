@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Tongseng Daging Sapi Kol Tanpa Santan">
+  <rect width="800" height="600" fill="#F1EBE1"/>
+  <rect x="24" y="24" width="752" height="552" rx="18" fill="none" stroke="#DDD5C9" stroke-width="2"/>
+  
+        <!-- Ceramic bowl shadow -->
+        <ellipse cx="400" cy="345" rx="205" ry="155" fill="#DDD3C5"/>
+        <!-- Ceramic outer bowl -->
+        <circle cx="400" cy="310" r="196" fill="#FAF7F2" stroke="#1C1917" stroke-width="5"/>
+        <circle cx="400" cy="310" r="172" fill="#E9C77E"/>
+        <!-- Gentle broth ripples -->
+        <circle cx="400" cy="310" r="136" fill="none" stroke="#FAF7F2" stroke-width="2.5" opacity="0.45"/>
+        <!-- Tofu / garnish pieces -->
+        <rect x="308" y="252" width="52" height="46" rx="10" fill="#FFFDF8" stroke="#1C1917" stroke-width="3.5" transform="rotate(-8 334 275)"/>
+        <rect x="424" y="268" width="56" height="48" rx="10" fill="#FFFDF8" stroke="#1C1917" stroke-width="3.5" transform="rotate(11 452 292)"/>
+        <ellipse cx="385" cy="355" rx="46" ry="30" fill="#F6DFB0" stroke="#1C1917" stroke-width="3.5"/>
+        <circle cx="385" cy="355" r="16" fill="#943318"/>
+        <!-- Herb rings & chili accents -->
+        <circle cx="352" cy="306" r="10" fill="#1B6B44"/>
+        <circle cx="418" cy="242" r="9" fill="#1B6B44"/>
+        <circle cx="458" cy="348" r="11" fill="#1B6B44"/>
+        <circle cx="322" cy="340" r="8" fill="#943318"/>
+        <circle cx="436" cy="328" r="7" fill="#943318"/>
+        <!-- Steam arcs -->
+        <path d="M340 124 C328 96, 352 78, 340 52" fill="none" stroke="#7D7469" stroke-width="4" stroke-linecap="round"/>
+        <path d="M400 108 C388 80, 412 62, 400 36" fill="none" stroke="#7D7469" stroke-width="4" stroke-linecap="round"/>
+        <path d="M460 124 C448 96, 472 78, 460 52" fill="none" stroke="#7D7469" stroke-width="4" stroke-linecap="round"/>
+      
+</svg>

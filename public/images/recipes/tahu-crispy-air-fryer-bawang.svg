@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Tahu Crispy Bawang Putih Air Fryer">
+  <rect width="800" height="600" fill="#F7EFE2"/>
+  <rect x="24" y="24" width="752" height="552" rx="18" fill="none" stroke="#DDD5C9" stroke-width="2"/>
+  
+        <!-- Warm terracotta table stripe -->
+        <rect x="110" y="425" width="580" height="44" rx="22" fill="#E6DAC9"/>
+        <!-- Oval stoneware platter -->
+        <ellipse cx="400" cy="305" rx="246" ry="158" fill="#FAF7F2" stroke="#1C1917" stroke-width="5"/>
+        <ellipse cx="400" cy="305" rx="212" ry="126" fill="#F4EDE2"/>
+        <!-- Golden crispy bites -->
+        <rect x="246" y="256" width="84" height="62" rx="16" fill="#D99442" stroke="#1C1917" stroke-width="4" transform="rotate(-12 288 287)"/>
+        <rect x="348" y="226" width="90" height="66" rx="16" fill="#E2A44D" stroke="#1C1917" stroke-width="4" transform="rotate(6 393 259)"/>
+        <rect x="448" y="264" width="82" height="62" rx="16" fill="#CF8738" stroke="#1C1917" stroke-width="4" transform="rotate(14 489 295)"/>
+        <rect x="312" y="318" width="88" height="62" rx="16" fill="#DC9A44" stroke="#1C1917" stroke-width="4" transform="rotate(-5 356 349)"/>
+        <!-- Small dipping saucer -->
+        <circle cx="478" cy="356" r="40" fill="#FAF7F2" stroke="#1C1917" stroke-width="4"/>
+        <circle cx="478" cy="356" r="27" fill="#B84323"/>
+        <!-- Herb flecks -->
+        <circle cx="380" cy="260" r="6" fill="#1B6B44"/>
+        <circle cx="348" cy="342" r="6" fill="#1B6B44"/>
+        <circle cx="290" cy="288" r="5" fill="#1B6B44"/>
+      
+</svg>
