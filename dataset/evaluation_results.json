@@ -1,0 +1,4564 @@
+{
+  "corpusStats": {
+    "totalDocs": 136,
+    "vocabularySize": 624,
+    "avgTokensPerDoc": 87.21,
+    "rawVocabularySize": 823
+  },
+  "models": [
+    {
+      "modelKey": "VSM",
+      "modelName": "VSM (TF-IDF + Cosine, Preprocessing 5 Tahap)",
+      "meanPrecisionAt5": 0.8667,
+      "meanPrecisionAt10": 0.7333,
+      "meanRecallAt10": 0.8721,
+      "map": 0.8737,
+      "mrr": 0.9583,
+      "avgRetrievedCount": 66.0833,
+      "perQuery": [
+        {
+          "queryId": "Q01",
+          "query": "sup tahu telur jahe bening",
+          "booleanQuery": "sup AND (tahu OR telur OR jahe) AND bening",
+          "description": "Sup bening hangat berbahan tahu, telur, atau jahe",
+          "relevantDocCodes": [
+            "DOC-002",
+            "DOC-033",
+            "DOC-039",
+            "DOC-046",
+            "DOC-048",
+            "DOC-114",
+            "DOC-122",
+            "DOC-129"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-002",
+              "title": "Sup Tahu Telur Jahe Hangat",
+              "score": 0.5381,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-116",
+              "title": "Fuyunghai Tahu Telur Wortel 14 Menit",
+              "score": 0.368,
+              "isRelevant": false
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-079",
+              "title": "Mi Kuah Jahe Sawi Telur 12 Menit",
+              "score": 0.3563,
+              "isRelevant": false
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-122",
+              "title": "Sup Kembang Kol Wortel Jahe 13 Menit",
+              "score": 0.3469,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-039",
+              "title": "Sup Brokoli Tahu Bawang Putih 12 Menit",
+              "score": 0.3266,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-114",
+              "title": "Sup Buncis Wortel Telur Bening 14 Menit",
+              "score": 0.2916,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-083",
+              "title": "Nasi Tim Tahu Jamur Rice Cooker",
+              "score": 0.2791,
+              "isRelevant": false
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-046",
+              "title": "Sup Jamur Tiram Jahe Bening 12 Menit",
+              "score": 0.2772,
+              "isRelevant": true
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-017",
+              "title": "Tahu Crispy Bawang Putih Air Fryer",
+              "score": 0.2751,
+              "isRelevant": false
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-129",
+              "title": "Sup Salmon Jahe Tomat Bening 14 Menit",
+              "score": 0.2576,
+              "isRelevant": true
+            }
+          ],
+          "precisionAt5": 0.6,
+          "precisionAt10": 0.6,
+          "recallAt10": 0.75,
+          "averagePrecision": 0.6373,
+          "reciprocalRank": 1,
+          "totalRetrieved": 68
+        },
+        {
+          "queryId": "Q02",
+          "query": "telor brambang cabe kecap",
+          "booleanQuery": "telor AND brambang AND cabe",
+          "description": "Uji sinonim lokal (telor, brambang, cabe) pada olahan telur berbumbu",
+          "relevantDocCodes": [
+            "DOC-001",
+            "DOC-004",
+            "DOC-008",
+            "DOC-009",
+            "DOC-032",
+            "DOC-060",
+            "DOC-070"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-103",
+              "title": "Telur Ceplok Pontianak Kecap Bawang Putih",
+              "score": 0.5359,
+              "isRelevant": false
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-009",
+              "title": "Telur Dadar Daun Bawang Renyah",
+              "score": 0.4557,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-029",
+              "title": "Semur Kentang Telur Kecap",
+              "score": 0.4396,
+              "isRelevant": false
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-004",
+              "title": "Nasi Goreng Kampung Bawang Merah",
+              "score": 0.4269,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-032",
+              "title": "Telur Ceplok Sambal Tomat Kilat",
+              "score": 0.4053,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-008",
+              "title": "Mi Nyemek Telur Sawi Pedas",
+              "score": 0.3879,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-001",
+              "title": "Tumis Tahu Telur Kecap Pedas Manis",
+              "score": 0.3855,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-060",
+              "title": "Telur Rebus Balado Merah Padang",
+              "score": 0.3721,
+              "isRelevant": true
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-007",
+              "title": "Tempe Orek Basah Kecap Cabai",
+              "score": 0.3584,
+              "isRelevant": false
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-078",
+              "title": "Mi Goreng Jawa Rumahan Kol Tomat",
+              "score": 0.3289,
+              "isRelevant": false
+            }
+          ],
+          "precisionAt5": 0.6,
+          "precisionAt10": 0.6,
+          "recallAt10": 0.8571,
+          "averagePrecision": 0.5675,
+          "reciprocalRank": 0.5,
+          "totalRetrieved": 129
+        },
+        {
+          "queryId": "Q03",
+          "query": "nasi rice cooker gurih",
+          "booleanQuery": "\"rice cooker\" AND (nasi OR beras)",
+          "description": "Olahan nasi dan bubur praktis menggunakan rice cooker",
+          "relevantDocCodes": [
+            "DOC-021",
+            "DOC-022",
+            "DOC-023",
+            "DOC-030",
+            "DOC-072",
+            "DOC-073",
+            "DOC-074",
+            "DOC-075",
+            "DOC-076",
+            "DOC-083"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-073",
+              "title": "Nasi Uduk Rice Cooker Pandan Gurih",
+              "score": 0.4882,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-021",
+              "title": "Nasi Liwet Rice Cooker Daun Salam",
+              "score": 0.4658,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-072",
+              "title": "Nasi Kuning Rice Cooker Wangi Serai",
+              "score": 0.4334,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-075",
+              "title": "Nasi Jamur Saus Tiram Rice Cooker",
+              "score": 0.4275,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-022",
+              "title": "Nasi Tim Ayam Jahe Rice Cooker",
+              "score": 0.4125,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-076",
+              "title": "Nasi Sosis Jagung Rice Cooker Anak Kos",
+              "score": 0.3988,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-030",
+              "title": "Nasi Udang Saus Tiram Rice Cooker",
+              "score": 0.3847,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-074",
+              "title": "Nasi Salmon Mentega Rice Cooker",
+              "score": 0.3819,
+              "isRelevant": true
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-083",
+              "title": "Nasi Tim Tahu Jamur Rice Cooker",
+              "score": 0.3446,
+              "isRelevant": true
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-023",
+              "title": "Bubur Ayam Gurih Rice Cooker",
+              "score": 0.3322,
+              "isRelevant": true
+            }
+          ],
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "recallAt10": 1,
+          "averagePrecision": 1,
+          "reciprocalRank": 1,
+          "totalRetrieved": 64
+        },
+        {
+          "queryId": "Q04",
+          "query": "panggang renyah air fryer",
+          "booleanQuery": "\"air fryer\" AND renyah",
+          "description": "Hidangan panggang renyah menggunakan air fryer",
+          "relevantDocCodes": [
+            "DOC-017",
+            "DOC-018",
+            "DOC-019",
+            "DOC-020",
+            "DOC-085",
+            "DOC-086",
+            "DOC-089",
+            "DOC-090",
+            "DOC-131"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-085",
+              "title": "Ayam Goreng Kuning Air Fryer Tanpa Minyak Banyak",
+              "score": 0.4113,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-088",
+              "title": "Ubi Jalar Panggang Madu Air Fryer",
+              "score": 0.3958,
+              "isRelevant": false
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-131",
+              "title": "Tahu Isi Sayur Renyah Air Fryer",
+              "score": 0.3778,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-089",
+              "title": "Singkong Bawang Ketumbar Air Fryer",
+              "score": 0.3743,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-094",
+              "title": "Bakso Bakar Kecap Pedas Air Fryer 12 Menit",
+              "score": 0.36,
+              "isRelevant": false
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-087",
+              "title": "Salmon Panggang Teriyaki Air Fryer 14 Menit",
+              "score": 0.3558,
+              "isRelevant": false
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-086",
+              "title": "Ikan Lele Crispy Air Fryer Bumbu Ketumbar",
+              "score": 0.3473,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-019",
+              "title": "Ayam Panggang Madu Bawang Air Fryer",
+              "score": 0.3382,
+              "isRelevant": true
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-090",
+              "title": "Jamur Tiram Crispy Air Fryer 15 Menit",
+              "score": 0.3313,
+              "isRelevant": true
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-095",
+              "title": "Sate Ayam Air Fryer Saus Kacang Kilat",
+              "score": 0.3311,
+              "isRelevant": false
+            }
+          ],
+          "precisionAt5": 0.6,
+          "precisionAt10": 0.6,
+          "recallAt10": 0.6667,
+          "averagePrecision": 0.6801,
+          "reciprocalRank": 1,
+          "totalRetrieved": 47
+        },
+        {
+          "queryId": "Q05",
+          "query": "salad segar timun tanpa kompor",
+          "booleanQuery": "\"tanpa kompor\" AND timun",
+          "description": "Menu segar tanpa kompor berbahan mentimun / salad",
+          "relevantDocCodes": [
+            "DOC-015",
+            "DOC-016",
+            "DOC-096",
+            "DOC-097",
+            "DOC-100",
+            "DOC-101",
+            "DOC-105",
+            "DOC-132"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-132",
+              "title": "Salad Alpukat Telur Rebus Tomat Tanpa Kompor",
+              "score": 0.4835,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-015",
+              "title": "Salad Tuna Timun Jeruk Nipis",
+              "score": 0.4353,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-100",
+              "title": "Acar Segar Timun Wortel Bawang Merah",
+              "score": 0.3982,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-096",
+              "title": "Sandwich Telur Rebus Timun Tanpa Kompor",
+              "score": 0.2994,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-097",
+              "title": "Rujak Timun Segar Sambal Gula Merah",
+              "score": 0.2931,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-016",
+              "title": "Salad Sayur Saus Kacang Kilat",
+              "score": 0.2575,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-105",
+              "title": "Karedok Sayur Segar Bumbu Kacang Sunda",
+              "score": 0.2052,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-101",
+              "title": "Roti Isi Tuna Pedas Jeruk Nipis Tanpa Kompor",
+              "score": 0.2,
+              "isRelevant": true
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-099",
+              "title": "Roti Selai Kacang Pisang Madu 5 Menit",
+              "score": 0.1269,
+              "isRelevant": false
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-098",
+              "title": "Mangkuk Alpukat Pisang Madu Tanpa Kompor",
+              "score": 0.1131,
+              "isRelevant": false
+            }
+          ],
+          "precisionAt5": 1,
+          "precisionAt10": 0.8,
+          "recallAt10": 1,
+          "averagePrecision": 1,
+          "reciprocalRank": 1,
+          "totalRetrieved": 55
+        },
+        {
+          "queryId": "Q06",
+          "query": "kuah santan tradisional gurih",
+          "booleanQuery": "santan AND (kuah OR nasi)",
+          "description": "Masakan Nusantara berbumbu santan",
+          "relevantDocCodes": [
+            "DOC-027",
+            "DOC-028",
+            "DOC-037",
+            "DOC-044",
+            "DOC-072",
+            "DOC-073",
+            "DOC-112",
+            "DOC-115",
+            "DOC-133"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-044",
+              "title": "Gulai Nangka Muda Kuah Santan Padang",
+              "score": 0.3041,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-112",
+              "title": "Kari Ayam Kentang Kuah Santan",
+              "score": 0.2674,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-037",
+              "title": "Soto Betawi Kuah Santan Daging Sapi",
+              "score": 0.2625,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-028",
+              "title": "Opor Ayam Kuah Santan Ringkas",
+              "score": 0.2557,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-027",
+              "title": "Sayur Lodeh Tahu Tempe Santan",
+              "score": 0.2518,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-115",
+              "title": "Kolak Ubi Pisang Pandan Kuah Santan",
+              "score": 0.2505,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-133",
+              "title": "Singkong Thailand Kuah Santan Pandan",
+              "score": 0.204,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-072",
+              "title": "Nasi Kuning Rice Cooker Wangi Serai",
+              "score": 0.1769,
+              "isRelevant": true
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-041",
+              "title": "Soto Ayam Lamongan Kuah Kuning",
+              "score": 0.1578,
+              "isRelevant": false
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-035",
+              "title": "Rawon Daging Sapi Kluwek Jawa Timur",
+              "score": 0.1572,
+              "isRelevant": false
+            }
+          ],
+          "precisionAt5": 1,
+          "precisionAt10": 0.8,
+          "recallAt10": 0.8889,
+          "averagePrecision": 0.9798,
+          "reciprocalRank": 1,
+          "totalRetrieved": 86
+        },
+        {
+          "queryId": "Q07",
+          "query": "tempe tahu kecap manis",
+          "booleanQuery": "(tempe OR tahu) AND kecap AND manis",
+          "description": "Lauk tempe atau tahu berbumbu kecap manis",
+          "relevantDocCodes": [
+            "DOC-001",
+            "DOC-007",
+            "DOC-055",
+            "DOC-108",
+            "DOC-127"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-108",
+              "title": "Semur Tahu Tempe Kecap Kayu Manis",
+              "score": 0.6521,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-007",
+              "title": "Tempe Orek Basah Kecap Cabai",
+              "score": 0.4554,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-127",
+              "title": "Tempe Bacem Gula Merah Ketumbar",
+              "score": 0.4399,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-055",
+              "title": "Tumis Kacang Panjang Tempe Kecap",
+              "score": 0.4275,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-027",
+              "title": "Sayur Lodeh Tahu Tempe Santan",
+              "score": 0.3948,
+              "isRelevant": false
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-001",
+              "title": "Tumis Tahu Telur Kecap Pedas Manis",
+              "score": 0.3439,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-018",
+              "title": "Tempe Lada Garam Air Fryer",
+              "score": 0.3376,
+              "isRelevant": false
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-017",
+              "title": "Tahu Crispy Bawang Putih Air Fryer",
+              "score": 0.3084,
+              "isRelevant": false
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-062",
+              "title": "Tempe Mendoan Daun Bawang Hangat",
+              "score": 0.3002,
+              "isRelevant": false
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-061",
+              "title": "Tahu Gejrot Kuah Gula Merah Pedas",
+              "score": 0.2848,
+              "isRelevant": false
+            }
+          ],
+          "precisionAt5": 0.8,
+          "precisionAt10": 0.5,
+          "recallAt10": 1,
+          "averagePrecision": 0.9667,
+          "reciprocalRank": 1,
+          "totalRetrieved": 73
+        },
+        {
+          "queryId": "Q08",
+          "query": "jamur tiram tumis sup",
+          "booleanQuery": "jamur AND tiram",
+          "description": "Beragam olahan jamur tiram tumis maupun berkuah",
+          "relevantDocCodes": [
+            "DOC-012",
+            "DOC-046",
+            "DOC-047",
+            "DOC-075",
+            "DOC-083",
+            "DOC-090",
+            "DOC-120",
+            "DOC-125",
+            "DOC-134"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-046",
+              "title": "Sup Jamur Tiram Jahe Bening 12 Menit",
+              "score": 0.5565,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-125",
+              "title": "Tahu Jamur Saus Tiram 12 Menit",
+              "score": 0.5334,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-012",
+              "title": "Tumis Jamur Tiram Cabai Rawit",
+              "score": 0.5321,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-120",
+              "title": "Nasi Goreng Jamur Sawi Vegetarian",
+              "score": 0.4659,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-075",
+              "title": "Nasi Jamur Saus Tiram Rice Cooker",
+              "score": 0.4464,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-090",
+              "title": "Jamur Tiram Crispy Air Fryer 15 Menit",
+              "score": 0.4272,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-083",
+              "title": "Nasi Tim Tahu Jamur Rice Cooker",
+              "score": 0.3895,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-047",
+              "title": "Sup Udang Bengkuang Bihun Kuah Bening",
+              "score": 0.2583,
+              "isRelevant": true
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-039",
+              "title": "Sup Brokoli Tahu Bawang Putih 12 Menit",
+              "score": 0.2557,
+              "isRelevant": false
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-134",
+              "title": "Sup Udang Tomat Asam Pedas 14 Menit",
+              "score": 0.2433,
+              "isRelevant": true
+            }
+          ],
+          "precisionAt5": 1,
+          "precisionAt10": 0.9,
+          "recallAt10": 1,
+          "averagePrecision": 0.9889,
+          "reciprocalRank": 1,
+          "totalRetrieved": 90
+        },
+        {
+          "queryId": "Q09",
+          "query": "mi kwetiau bihun kuah goreng",
+          "booleanQuery": "mi OR kwetiau OR bihun",
+          "description": "Aneka hidangan mi, kwetiau, dan bihun",
+          "relevantDocCodes": [
+            "DOC-008",
+            "DOC-024",
+            "DOC-031",
+            "DOC-041",
+            "DOC-047",
+            "DOC-049",
+            "DOC-077",
+            "DOC-078",
+            "DOC-079",
+            "DOC-080",
+            "DOC-084"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-084",
+              "title": "Kwetiau Siram Kuah Telur Sawi 13 Menit",
+              "score": 0.4022,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-079",
+              "title": "Mi Kuah Jahe Sawi Telur 12 Menit",
+              "score": 0.3593,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-008",
+              "title": "Mi Nyemek Telur Sawi Pedas",
+              "score": 0.3585,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-078",
+              "title": "Mi Goreng Jawa Rumahan Kol Tomat",
+              "score": 0.3459,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-077",
+              "title": "Kwetiau Goreng Udang Tauge 14 Menit",
+              "score": 0.3196,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-080",
+              "title": "Bihun Kuah Bening Ayam Suwir 14 Menit",
+              "score": 0.3146,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-031",
+              "title": "Bihun Goreng Sosis Sawi Rumahan",
+              "score": 0.2896,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-049",
+              "title": "Sup Kol Bakso Bihun Bening 13 Menit",
+              "score": 0.2245,
+              "isRelevant": true
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-047",
+              "title": "Sup Udang Bengkuang Bihun Kuah Bening",
+              "score": 0.2013,
+              "isRelevant": true
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-041",
+              "title": "Soto Ayam Lamongan Kuah Kuning",
+              "score": 0.1991,
+              "isRelevant": true
+            }
+          ],
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "recallAt10": 0.9091,
+          "averagePrecision": 1,
+          "reciprocalRank": 1,
+          "totalRetrieved": 109
+        },
+        {
+          "queryId": "Q10",
+          "query": "ikan tongkol kembung kemangi",
+          "booleanQuery": "ikan AND (kembung OR tongkol OR salmon OR lele)",
+          "description": "Aneka masakan ikan Nusantara (tongkol, kembung, lele, salmon)",
+          "relevantDocCodes": [
+            "DOC-040",
+            "DOC-051",
+            "DOC-064",
+            "DOC-074",
+            "DOC-081",
+            "DOC-086",
+            "DOC-087",
+            "DOC-107",
+            "DOC-129"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-040",
+              "title": "Sop Ikan Kembung Kemangi Asam Segar",
+              "score": 0.5336,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-051",
+              "title": "Tongkol Suwir Kemangi Cabai Rawit",
+              "score": 0.482,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-081",
+              "title": "Nasi Panggang Tongkol Kemangi 1 Wajan",
+              "score": 0.4785,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-107",
+              "title": "Ikan Tongkol Balado Cabai Merah",
+              "score": 0.4228,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-064",
+              "title": "Ikan Kembung Bumbu Pesmol Kuning",
+              "score": 0.3485,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-070",
+              "title": "Nasi Goreng Teri Medan Kemangi",
+              "score": 0.2139,
+              "isRelevant": false
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-057",
+              "title": "Ayam Rica-Rica Kemangi Khas Manado",
+              "score": 0.1963,
+              "isRelevant": false
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-067",
+              "title": "Tahu Penyet Sambal Terasi Kemangi",
+              "score": 0.1607,
+              "isRelevant": false
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-105",
+              "title": "Karedok Sayur Segar Bumbu Kacang Sunda",
+              "score": 0.1594,
+              "isRelevant": false
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-086",
+              "title": "Ikan Lele Crispy Air Fryer Bumbu Ketumbar",
+              "score": 0.1119,
+              "isRelevant": true
+            }
+          ],
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "recallAt10": 0.6667,
+          "averagePrecision": 0.7959,
+          "reciprocalRank": 1,
+          "totalRetrieved": 18
+        },
+        {
+          "queryId": "Q11",
+          "query": "udang cumi saus tiram",
+          "booleanQuery": "(udang OR cumi) AND NOT santan",
+          "description": "Olahan seafood udang dan cumi tanpa santan",
+          "relevantDocCodes": [
+            "DOC-025",
+            "DOC-030",
+            "DOC-047",
+            "DOC-052",
+            "DOC-054",
+            "DOC-065",
+            "DOC-077",
+            "DOC-118",
+            "DOC-121",
+            "DOC-134",
+            "DOC-135"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-118",
+              "title": "Cumi Saus Tiram Bawang Bombay 12 Menit",
+              "score": 0.6318,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-065",
+              "title": "Udang Saus Asam Manis 15 Menit",
+              "score": 0.4471,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-052",
+              "title": "Tumis Cumi Cabai Hijau Tomat",
+              "score": 0.3961,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-121",
+              "title": "Tumis Udang Buncis Cabai Merah 12 Menit",
+              "score": 0.3669,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-047",
+              "title": "Sup Udang Bengkuang Bihun Kuah Bening",
+              "score": 0.3509,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-030",
+              "title": "Nasi Udang Saus Tiram Rice Cooker",
+              "score": 0.3465,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-125",
+              "title": "Tahu Jamur Saus Tiram 12 Menit",
+              "score": 0.3439,
+              "isRelevant": false
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-134",
+              "title": "Sup Udang Tomat Asam Pedas 14 Menit",
+              "score": 0.2807,
+              "isRelevant": true
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-056",
+              "title": "Tumis Brokoli Ayam Saus Tiram",
+              "score": 0.2627,
+              "isRelevant": false
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-135",
+              "title": "Nasi Goreng Udang Jagung Mentega",
+              "score": 0.2555,
+              "isRelevant": true
+            }
+          ],
+          "precisionAt5": 1,
+          "precisionAt10": 0.8,
+          "recallAt10": 0.7273,
+          "averagePrecision": 0.9193,
+          "reciprocalRank": 1,
+          "totalRetrieved": 35
+        },
+        {
+          "queryId": "Q12",
+          "query": "pisang alpukat madu oatmeal tanpa kompor",
+          "booleanQuery": "\"tanpa kompor\" AND (pisang OR alpukat)",
+          "description": "Sarapan dan camilan sehat buah/oatmeal tanpa kompor",
+          "relevantDocCodes": [
+            "DOC-013",
+            "DOC-014",
+            "DOC-098",
+            "DOC-099",
+            "DOC-102",
+            "DOC-132"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-098",
+              "title": "Mangkuk Alpukat Pisang Madu Tanpa Kompor",
+              "score": 0.7726,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-014",
+              "title": "Overnight Oat Pisang Madu",
+              "score": 0.4716,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-099",
+              "title": "Roti Selai Kacang Pisang Madu 5 Menit",
+              "score": 0.4118,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-102",
+              "title": "Overnight Oat Selai Kacang Pisang Bebas Susu",
+              "score": 0.4003,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-093",
+              "title": "Pisang Panggang Madu Keju Air Fryer",
+              "score": 0.3642,
+              "isRelevant": false
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-132",
+              "title": "Salad Alpukat Telur Rebus Tomat Tanpa Kompor",
+              "score": 0.3501,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-013",
+              "title": "Roti Alpukat Telur Rebus Tanpa Kompor",
+              "score": 0.2819,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-019",
+              "title": "Ayam Panggang Madu Bawang Air Fryer",
+              "score": 0.1597,
+              "isRelevant": false
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-115",
+              "title": "Kolak Ubi Pisang Pandan Kuah Santan",
+              "score": 0.1569,
+              "isRelevant": false
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-100",
+              "title": "Acar Segar Timun Wortel Bawang Merah",
+              "score": 0.1108,
+              "isRelevant": false
+            }
+          ],
+          "precisionAt5": 0.8,
+          "precisionAt10": 0.6,
+          "recallAt10": 1,
+          "averagePrecision": 0.9484,
+          "reciprocalRank": 1,
+          "totalRetrieved": 19
+        }
+      ]
+    },
+    {
+      "modelKey": "BM25",
+      "modelName": "Okapi BM25 (k1 = 1.5, b = 0.75)",
+      "meanPrecisionAt5": 0.9167,
+      "meanPrecisionAt10": 0.75,
+      "meanRecallAt10": 0.895,
+      "map": 0.9038,
+      "mrr": 1,
+      "avgRetrievedCount": 66.0833,
+      "perQuery": [
+        {
+          "queryId": "Q01",
+          "query": "sup tahu telur jahe bening",
+          "booleanQuery": "sup AND (tahu OR telur OR jahe) AND bening",
+          "description": "Sup bening hangat berbahan tahu, telur, atau jahe",
+          "relevantDocCodes": [
+            "DOC-002",
+            "DOC-033",
+            "DOC-039",
+            "DOC-046",
+            "DOC-048",
+            "DOC-114",
+            "DOC-122",
+            "DOC-129"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-002",
+              "title": "Sup Tahu Telur Jahe Hangat",
+              "score": 14.7872,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-039",
+              "title": "Sup Brokoli Tahu Bawang Putih 12 Menit",
+              "score": 9.7926,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-122",
+              "title": "Sup Kembang Kol Wortel Jahe 13 Menit",
+              "score": 9.5221,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-079",
+              "title": "Mi Kuah Jahe Sawi Telur 12 Menit",
+              "score": 9.2052,
+              "isRelevant": false
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-129",
+              "title": "Sup Salmon Jahe Tomat Bening 14 Menit",
+              "score": 8.8509,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-046",
+              "title": "Sup Jamur Tiram Jahe Bening 12 Menit",
+              "score": 8.7676,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-114",
+              "title": "Sup Buncis Wortel Telur Bening 14 Menit",
+              "score": 8.6107,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-083",
+              "title": "Nasi Tim Tahu Jamur Rice Cooker",
+              "score": 7.4974,
+              "isRelevant": false
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-116",
+              "title": "Fuyunghai Tahu Telur Wortel 14 Menit",
+              "score": 7.4349,
+              "isRelevant": false
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-040",
+              "title": "Sop Ikan Kembung Kemangi Asam Segar",
+              "score": 6.5508,
+              "isRelevant": false
+            }
+          ],
+          "precisionAt5": 0.8,
+          "precisionAt10": 0.6,
+          "recallAt10": 0.75,
+          "averagePrecision": 0.8119,
+          "reciprocalRank": 1,
+          "totalRetrieved": 68
+        },
+        {
+          "queryId": "Q02",
+          "query": "telor brambang cabe kecap",
+          "booleanQuery": "telor AND brambang AND cabe",
+          "description": "Uji sinonim lokal (telor, brambang, cabe) pada olahan telur berbumbu",
+          "relevantDocCodes": [
+            "DOC-001",
+            "DOC-004",
+            "DOC-008",
+            "DOC-009",
+            "DOC-032",
+            "DOC-060",
+            "DOC-070"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-008",
+              "title": "Mi Nyemek Telur Sawi Pedas",
+              "score": 7.236,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-004",
+              "title": "Nasi Goreng Kampung Bawang Merah",
+              "score": 6.9408,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-001",
+              "title": "Tumis Tahu Telur Kecap Pedas Manis",
+              "score": 6.4795,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-029",
+              "title": "Semur Kentang Telur Kecap",
+              "score": 6.3621,
+              "isRelevant": false
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-032",
+              "title": "Telur Ceplok Sambal Tomat Kilat",
+              "score": 6.2236,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-078",
+              "title": "Mi Goreng Jawa Rumahan Kol Tomat",
+              "score": 5.9308,
+              "isRelevant": false
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-009",
+              "title": "Telur Dadar Daun Bawang Renyah",
+              "score": 5.8232,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-070",
+              "title": "Nasi Goreng Teri Medan Kemangi",
+              "score": 5.7926,
+              "isRelevant": true
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-103",
+              "title": "Telur Ceplok Pontianak Kecap Bawang Putih",
+              "score": 5.6469,
+              "isRelevant": false
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-060",
+              "title": "Telur Rebus Balado Merah Padang",
+              "score": 5.5381,
+              "isRelevant": true
+            }
+          ],
+          "precisionAt5": 0.8,
+          "precisionAt10": 0.7,
+          "recallAt10": 1,
+          "averagePrecision": 0.852,
+          "reciprocalRank": 1,
+          "totalRetrieved": 129
+        },
+        {
+          "queryId": "Q03",
+          "query": "nasi rice cooker gurih",
+          "booleanQuery": "\"rice cooker\" AND (nasi OR beras)",
+          "description": "Olahan nasi dan bubur praktis menggunakan rice cooker",
+          "relevantDocCodes": [
+            "DOC-021",
+            "DOC-022",
+            "DOC-023",
+            "DOC-030",
+            "DOC-072",
+            "DOC-073",
+            "DOC-074",
+            "DOC-075",
+            "DOC-076",
+            "DOC-083"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-073",
+              "title": "Nasi Uduk Rice Cooker Pandan Gurih",
+              "score": 9.1906,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-021",
+              "title": "Nasi Liwet Rice Cooker Daun Salam",
+              "score": 8.8903,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-075",
+              "title": "Nasi Jamur Saus Tiram Rice Cooker",
+              "score": 8.8437,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-074",
+              "title": "Nasi Salmon Mentega Rice Cooker",
+              "score": 8.8437,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-030",
+              "title": "Nasi Udang Saus Tiram Rice Cooker",
+              "score": 8.5892,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-022",
+              "title": "Nasi Tim Ayam Jahe Rice Cooker",
+              "score": 8.5879,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-072",
+              "title": "Nasi Kuning Rice Cooker Wangi Serai",
+              "score": 8.1698,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-023",
+              "title": "Bubur Ayam Gurih Rice Cooker",
+              "score": 7.8198,
+              "isRelevant": true
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-083",
+              "title": "Nasi Tim Tahu Jamur Rice Cooker",
+              "score": 7.7745,
+              "isRelevant": true
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-076",
+              "title": "Nasi Sosis Jagung Rice Cooker Anak Kos",
+              "score": 7.6216,
+              "isRelevant": true
+            }
+          ],
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "recallAt10": 1,
+          "averagePrecision": 1,
+          "reciprocalRank": 1,
+          "totalRetrieved": 64
+        },
+        {
+          "queryId": "Q04",
+          "query": "panggang renyah air fryer",
+          "booleanQuery": "\"air fryer\" AND renyah",
+          "description": "Hidangan panggang renyah menggunakan air fryer",
+          "relevantDocCodes": [
+            "DOC-017",
+            "DOC-018",
+            "DOC-019",
+            "DOC-020",
+            "DOC-085",
+            "DOC-086",
+            "DOC-089",
+            "DOC-090",
+            "DOC-131"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-089",
+              "title": "Singkong Bawang Ketumbar Air Fryer",
+              "score": 9.312,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-086",
+              "title": "Ikan Lele Crispy Air Fryer Bumbu Ketumbar",
+              "score": 9.1944,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-085",
+              "title": "Ayam Goreng Kuning Air Fryer Tanpa Minyak Banyak",
+              "score": 8.8203,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-131",
+              "title": "Tahu Isi Sayur Renyah Air Fryer",
+              "score": 8.782,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-090",
+              "title": "Jamur Tiram Crispy Air Fryer 15 Menit",
+              "score": 8.6984,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-020",
+              "title": "Kentang Panggang Keju Air Fryer",
+              "score": 8.463,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-092",
+              "title": "Roti Tawar Pizza Sosis Keju Air Fryer 10 Menit",
+              "score": 8.301,
+              "isRelevant": false
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-017",
+              "title": "Tahu Crispy Bawang Putih Air Fryer",
+              "score": 8.1096,
+              "isRelevant": true
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-088",
+              "title": "Ubi Jalar Panggang Madu Air Fryer",
+              "score": 7.8814,
+              "isRelevant": false
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-018",
+              "title": "Tempe Lada Garam Air Fryer",
+              "score": 7.7923,
+              "isRelevant": true
+            }
+          ],
+          "precisionAt5": 1,
+          "precisionAt10": 0.8,
+          "recallAt10": 0.8889,
+          "averagePrecision": 0.9153,
+          "reciprocalRank": 1,
+          "totalRetrieved": 47
+        },
+        {
+          "queryId": "Q05",
+          "query": "salad segar timun tanpa kompor",
+          "booleanQuery": "\"tanpa kompor\" AND timun",
+          "description": "Menu segar tanpa kompor berbahan mentimun / salad",
+          "relevantDocCodes": [
+            "DOC-015",
+            "DOC-016",
+            "DOC-096",
+            "DOC-097",
+            "DOC-100",
+            "DOC-101",
+            "DOC-105",
+            "DOC-132"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-132",
+              "title": "Salad Alpukat Telur Rebus Tomat Tanpa Kompor",
+              "score": 15.8439,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-015",
+              "title": "Salad Tuna Timun Jeruk Nipis",
+              "score": 14.9062,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-016",
+              "title": "Salad Sayur Saus Kacang Kilat",
+              "score": 11.9425,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-100",
+              "title": "Acar Segar Timun Wortel Bawang Merah",
+              "score": 10.4612,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-097",
+              "title": "Rujak Timun Segar Sambal Gula Merah",
+              "score": 10.1085,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-096",
+              "title": "Sandwich Telur Rebus Timun Tanpa Kompor",
+              "score": 9.8051,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-101",
+              "title": "Roti Isi Tuna Pedas Jeruk Nipis Tanpa Kompor",
+              "score": 9.0927,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-105",
+              "title": "Karedok Sayur Segar Bumbu Kacang Sunda",
+              "score": 8.0774,
+              "isRelevant": true
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-099",
+              "title": "Roti Selai Kacang Pisang Madu 5 Menit",
+              "score": 4.202,
+              "isRelevant": false
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-098",
+              "title": "Mangkuk Alpukat Pisang Madu Tanpa Kompor",
+              "score": 4.1122,
+              "isRelevant": false
+            }
+          ],
+          "precisionAt5": 1,
+          "precisionAt10": 0.8,
+          "recallAt10": 1,
+          "averagePrecision": 1,
+          "reciprocalRank": 1,
+          "totalRetrieved": 55
+        },
+        {
+          "queryId": "Q06",
+          "query": "kuah santan tradisional gurih",
+          "booleanQuery": "santan AND (kuah OR nasi)",
+          "description": "Masakan Nusantara berbumbu santan",
+          "relevantDocCodes": [
+            "DOC-027",
+            "DOC-028",
+            "DOC-037",
+            "DOC-044",
+            "DOC-072",
+            "DOC-073",
+            "DOC-112",
+            "DOC-115",
+            "DOC-133"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-044",
+              "title": "Gulai Nangka Muda Kuah Santan Padang",
+              "score": 8.8517,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-115",
+              "title": "Kolak Ubi Pisang Pandan Kuah Santan",
+              "score": 7.6554,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-035",
+              "title": "Rawon Daging Sapi Kluwek Jawa Timur",
+              "score": 6.3659,
+              "isRelevant": false
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-112",
+              "title": "Kari Ayam Kentang Kuah Santan",
+              "score": 5.6793,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-072",
+              "title": "Nasi Kuning Rice Cooker Wangi Serai",
+              "score": 5.6603,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-028",
+              "title": "Opor Ayam Kuah Santan Ringkas",
+              "score": 5.5706,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-037",
+              "title": "Soto Betawi Kuah Santan Daging Sapi",
+              "score": 5.4265,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-133",
+              "title": "Singkong Thailand Kuah Santan Pandan",
+              "score": 5.3276,
+              "isRelevant": true
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-027",
+              "title": "Sayur Lodeh Tahu Tempe Santan",
+              "score": 5.2215,
+              "isRelevant": true
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-106",
+              "title": "Ayam Ungkep Lengkuas Gurih Rumahan",
+              "score": 4.39,
+              "isRelevant": false
+            }
+          ],
+          "precisionAt5": 0.8,
+          "precisionAt10": 0.8,
+          "recallAt10": 0.8889,
+          "averagePrecision": 0.8371,
+          "reciprocalRank": 1,
+          "totalRetrieved": 86
+        },
+        {
+          "queryId": "Q07",
+          "query": "tempe tahu kecap manis",
+          "booleanQuery": "(tempe OR tahu) AND kecap AND manis",
+          "description": "Lauk tempe atau tahu berbumbu kecap manis",
+          "relevantDocCodes": [
+            "DOC-001",
+            "DOC-007",
+            "DOC-055",
+            "DOC-108",
+            "DOC-127"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-108",
+              "title": "Semur Tahu Tempe Kecap Kayu Manis",
+              "score": 13.2788,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-055",
+              "title": "Tumis Kacang Panjang Tempe Kecap",
+              "score": 9.1748,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-027",
+              "title": "Sayur Lodeh Tahu Tempe Santan",
+              "score": 9.1342,
+              "isRelevant": false
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-127",
+              "title": "Tempe Bacem Gula Merah Ketumbar",
+              "score": 9.0125,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-007",
+              "title": "Tempe Orek Basah Kecap Cabai",
+              "score": 8.7628,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-061",
+              "title": "Tahu Gejrot Kuah Gula Merah Pedas",
+              "score": 7.3036,
+              "isRelevant": false
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-001",
+              "title": "Tumis Tahu Telur Kecap Pedas Manis",
+              "score": 7.1379,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-062",
+              "title": "Tempe Mendoan Daun Bawang Hangat",
+              "score": 6.9985,
+              "isRelevant": false
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-083",
+              "title": "Nasi Tim Tahu Jamur Rice Cooker",
+              "score": 6.0019,
+              "isRelevant": false
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-116",
+              "title": "Fuyunghai Tahu Telur Wortel 14 Menit",
+              "score": 5.706,
+              "isRelevant": false
+            }
+          ],
+          "precisionAt5": 0.8,
+          "precisionAt10": 0.5,
+          "recallAt10": 1,
+          "averagePrecision": 0.8529,
+          "reciprocalRank": 1,
+          "totalRetrieved": 73
+        },
+        {
+          "queryId": "Q08",
+          "query": "jamur tiram tumis sup",
+          "booleanQuery": "jamur AND tiram",
+          "description": "Beragam olahan jamur tiram tumis maupun berkuah",
+          "relevantDocCodes": [
+            "DOC-012",
+            "DOC-046",
+            "DOC-047",
+            "DOC-075",
+            "DOC-083",
+            "DOC-090",
+            "DOC-120",
+            "DOC-125",
+            "DOC-134"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-046",
+              "title": "Sup Jamur Tiram Jahe Bening 12 Menit",
+              "score": 10.433,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-047",
+              "title": "Sup Udang Bengkuang Bihun Kuah Bening",
+              "score": 9.2126,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-125",
+              "title": "Tahu Jamur Saus Tiram 12 Menit",
+              "score": 8.8761,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-012",
+              "title": "Tumis Jamur Tiram Cabai Rawit",
+              "score": 8.5016,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-120",
+              "title": "Nasi Goreng Jamur Sawi Vegetarian",
+              "score": 8.2064,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-134",
+              "title": "Sup Udang Tomat Asam Pedas 14 Menit",
+              "score": 7.8964,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-075",
+              "title": "Nasi Jamur Saus Tiram Rice Cooker",
+              "score": 7.6993,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-090",
+              "title": "Jamur Tiram Crispy Air Fryer 15 Menit",
+              "score": 7.606,
+              "isRelevant": true
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-083",
+              "title": "Nasi Tim Tahu Jamur Rice Cooker",
+              "score": 7.4536,
+              "isRelevant": true
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-039",
+              "title": "Sup Brokoli Tahu Bawang Putih 12 Menit",
+              "score": 6.8584,
+              "isRelevant": false
+            }
+          ],
+          "precisionAt5": 1,
+          "precisionAt10": 0.9,
+          "recallAt10": 1,
+          "averagePrecision": 1,
+          "reciprocalRank": 1,
+          "totalRetrieved": 90
+        },
+        {
+          "queryId": "Q09",
+          "query": "mi kwetiau bihun kuah goreng",
+          "booleanQuery": "mi OR kwetiau OR bihun",
+          "description": "Aneka hidangan mi, kwetiau, dan bihun",
+          "relevantDocCodes": [
+            "DOC-008",
+            "DOC-024",
+            "DOC-031",
+            "DOC-041",
+            "DOC-047",
+            "DOC-049",
+            "DOC-077",
+            "DOC-078",
+            "DOC-079",
+            "DOC-080",
+            "DOC-084"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-084",
+              "title": "Kwetiau Siram Kuah Telur Sawi 13 Menit",
+              "score": 10.2774,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-008",
+              "title": "Mi Nyemek Telur Sawi Pedas",
+              "score": 9.4378,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-079",
+              "title": "Mi Kuah Jahe Sawi Telur 12 Menit",
+              "score": 9.1959,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-077",
+              "title": "Kwetiau Goreng Udang Tauge 14 Menit",
+              "score": 8.5439,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-078",
+              "title": "Mi Goreng Jawa Rumahan Kol Tomat",
+              "score": 8.069,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-080",
+              "title": "Bihun Kuah Bening Ayam Suwir 14 Menit",
+              "score": 7.9429,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-049",
+              "title": "Sup Kol Bakso Bihun Bening 13 Menit",
+              "score": 7.2486,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-047",
+              "title": "Sup Udang Bengkuang Bihun Kuah Bening",
+              "score": 7.206,
+              "isRelevant": true
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-041",
+              "title": "Soto Ayam Lamongan Kuah Kuning",
+              "score": 6.8884,
+              "isRelevant": true
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-031",
+              "title": "Bihun Goreng Sosis Sawi Rumahan",
+              "score": 6.8536,
+              "isRelevant": true
+            }
+          ],
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "recallAt10": 0.9091,
+          "averagePrecision": 1,
+          "reciprocalRank": 1,
+          "totalRetrieved": 109
+        },
+        {
+          "queryId": "Q10",
+          "query": "ikan tongkol kembung kemangi",
+          "booleanQuery": "ikan AND (kembung OR tongkol OR salmon OR lele)",
+          "description": "Aneka masakan ikan Nusantara (tongkol, kembung, lele, salmon)",
+          "relevantDocCodes": [
+            "DOC-040",
+            "DOC-051",
+            "DOC-064",
+            "DOC-074",
+            "DOC-081",
+            "DOC-086",
+            "DOC-087",
+            "DOC-107",
+            "DOC-129"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-040",
+              "title": "Sop Ikan Kembung Kemangi Asam Segar",
+              "score": 16.2883,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-051",
+              "title": "Tongkol Suwir Kemangi Cabai Rawit",
+              "score": 15.3212,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-081",
+              "title": "Nasi Panggang Tongkol Kemangi 1 Wajan",
+              "score": 15.2242,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-107",
+              "title": "Ikan Tongkol Balado Cabai Merah",
+              "score": 11.2312,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-064",
+              "title": "Ikan Kembung Bumbu Pesmol Kuning",
+              "score": 10.8535,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-070",
+              "title": "Nasi Goreng Teri Medan Kemangi",
+              "score": 7.5966,
+              "isRelevant": false
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-057",
+              "title": "Ayam Rica-Rica Kemangi Khas Manado",
+              "score": 5.459,
+              "isRelevant": false
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-067",
+              "title": "Tahu Penyet Sambal Terasi Kemangi",
+              "score": 5.3601,
+              "isRelevant": false
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-105",
+              "title": "Karedok Sayur Segar Bumbu Kacang Sunda",
+              "score": 5.1872,
+              "isRelevant": false
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-086",
+              "title": "Ikan Lele Crispy Air Fryer Bumbu Ketumbar",
+              "score": 4.0691,
+              "isRelevant": true
+            }
+          ],
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "recallAt10": 0.6667,
+          "averagePrecision": 0.7922,
+          "reciprocalRank": 1,
+          "totalRetrieved": 18
+        },
+        {
+          "queryId": "Q11",
+          "query": "udang cumi saus tiram",
+          "booleanQuery": "(udang OR cumi) AND NOT santan",
+          "description": "Olahan seafood udang dan cumi tanpa santan",
+          "relevantDocCodes": [
+            "DOC-025",
+            "DOC-030",
+            "DOC-047",
+            "DOC-052",
+            "DOC-054",
+            "DOC-065",
+            "DOC-077",
+            "DOC-118",
+            "DOC-121",
+            "DOC-134",
+            "DOC-135"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-118",
+              "title": "Cumi Saus Tiram Bawang Bombay 12 Menit",
+              "score": 15.0394,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-030",
+              "title": "Nasi Udang Saus Tiram Rice Cooker",
+              "score": 10.8176,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-121",
+              "title": "Tumis Udang Buncis Cabai Merah 12 Menit",
+              "score": 10.7812,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-065",
+              "title": "Udang Saus Asam Manis 15 Menit",
+              "score": 9.0294,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-047",
+              "title": "Sup Udang Bengkuang Bihun Kuah Bening",
+              "score": 8.1989,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-052",
+              "title": "Tumis Cumi Cabai Hijau Tomat",
+              "score": 7.9828,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-134",
+              "title": "Sup Udang Tomat Asam Pedas 14 Menit",
+              "score": 7.7614,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-125",
+              "title": "Tahu Jamur Saus Tiram 12 Menit",
+              "score": 7.3329,
+              "isRelevant": false
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-056",
+              "title": "Tumis Brokoli Ayam Saus Tiram",
+              "score": 6.9685,
+              "isRelevant": false
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-104",
+              "title": "Tumis Buncis Sapi Cincang Bawang Putih",
+              "score": 6.3182,
+              "isRelevant": false
+            }
+          ],
+          "precisionAt5": 1,
+          "precisionAt10": 0.7,
+          "recallAt10": 0.6364,
+          "averagePrecision": 0.8361,
+          "reciprocalRank": 1,
+          "totalRetrieved": 35
+        },
+        {
+          "queryId": "Q12",
+          "query": "pisang alpukat madu oatmeal tanpa kompor",
+          "booleanQuery": "\"tanpa kompor\" AND (pisang OR alpukat)",
+          "description": "Sarapan dan camilan sehat buah/oatmeal tanpa kompor",
+          "relevantDocCodes": [
+            "DOC-013",
+            "DOC-014",
+            "DOC-098",
+            "DOC-099",
+            "DOC-102",
+            "DOC-132"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-098",
+              "title": "Mangkuk Alpukat Pisang Madu Tanpa Kompor",
+              "score": 28.3018,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-014",
+              "title": "Overnight Oat Pisang Madu",
+              "score": 19.2684,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-102",
+              "title": "Overnight Oat Selai Kacang Pisang Bebas Susu",
+              "score": 18.4404,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-099",
+              "title": "Roti Selai Kacang Pisang Madu 5 Menit",
+              "score": 15.1777,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-093",
+              "title": "Pisang Panggang Madu Keju Air Fryer",
+              "score": 11.7491,
+              "isRelevant": false
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-132",
+              "title": "Salad Alpukat Telur Rebus Tomat Tanpa Kompor",
+              "score": 11.1748,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-013",
+              "title": "Roti Alpukat Telur Rebus Tanpa Kompor",
+              "score": 10.0401,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-115",
+              "title": "Kolak Ubi Pisang Pandan Kuah Santan",
+              "score": 5.6241,
+              "isRelevant": false
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-019",
+              "title": "Ayam Panggang Madu Bawang Air Fryer",
+              "score": 5.1048,
+              "isRelevant": false
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-088",
+              "title": "Ubi Jalar Panggang Madu Air Fryer",
+              "score": 4.9483,
+              "isRelevant": false
+            }
+          ],
+          "precisionAt5": 0.8,
+          "precisionAt10": 0.6,
+          "recallAt10": 1,
+          "averagePrecision": 0.9484,
+          "reciprocalRank": 1,
+          "totalRetrieved": 19
+        }
+      ]
+    },
+    {
+      "modelKey": "VSM_NO_PREPROC",
+      "modelName": "VSM Tanpa Preprocessing (Ablation)",
+      "meanPrecisionAt5": 0.8333,
+      "meanPrecisionAt10": 0.675,
+      "meanRecallAt10": 0.7924,
+      "map": 0.8265,
+      "mrr": 0.9236,
+      "avgRetrievedCount": 68.3333,
+      "perQuery": [
+        {
+          "queryId": "Q01",
+          "query": "sup tahu telur jahe bening",
+          "booleanQuery": "sup AND (tahu OR telur OR jahe) AND bening",
+          "description": "Sup bening hangat berbahan tahu, telur, atau jahe",
+          "relevantDocCodes": [
+            "DOC-002",
+            "DOC-033",
+            "DOC-039",
+            "DOC-046",
+            "DOC-048",
+            "DOC-114",
+            "DOC-122",
+            "DOC-129"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-002",
+              "title": "Sup Tahu Telur Jahe Hangat",
+              "score": 0.5094,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-116",
+              "title": "Fuyunghai Tahu Telur Wortel 14 Menit",
+              "score": 0.3606,
+              "isRelevant": false
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-079",
+              "title": "Mi Kuah Jahe Sawi Telur 12 Menit",
+              "score": 0.3478,
+              "isRelevant": false
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-122",
+              "title": "Sup Kembang Kol Wortel Jahe 13 Menit",
+              "score": 0.338,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-039",
+              "title": "Sup Brokoli Tahu Bawang Putih 12 Menit",
+              "score": 0.3119,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-114",
+              "title": "Sup Buncis Wortel Telur Bening 14 Menit",
+              "score": 0.2812,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-046",
+              "title": "Sup Jamur Tiram Jahe Bening 12 Menit",
+              "score": 0.2712,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-083",
+              "title": "Nasi Tim Tahu Jamur Rice Cooker",
+              "score": 0.2574,
+              "isRelevant": false
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-017",
+              "title": "Tahu Crispy Bawang Putih Air Fryer",
+              "score": 0.2497,
+              "isRelevant": false
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-129",
+              "title": "Sup Salmon Jahe Tomat Bening 14 Menit",
+              "score": 0.2471,
+              "isRelevant": true
+            }
+          ],
+          "precisionAt5": 0.6,
+          "precisionAt10": 0.6,
+          "recallAt10": 0.75,
+          "averagePrecision": 0.6452,
+          "reciprocalRank": 1,
+          "totalRetrieved": 68
+        },
+        {
+          "queryId": "Q02",
+          "query": "telor brambang cabe kecap",
+          "booleanQuery": "telor AND brambang AND cabe",
+          "description": "Uji sinonim lokal (telor, brambang, cabe) pada olahan telur berbumbu",
+          "relevantDocCodes": [
+            "DOC-001",
+            "DOC-004",
+            "DOC-008",
+            "DOC-009",
+            "DOC-032",
+            "DOC-060",
+            "DOC-070"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-103",
+              "title": "Telur Ceplok Pontianak Kecap Bawang Putih",
+              "score": 0.424,
+              "isRelevant": false
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-068",
+              "title": "Ayam Saus Teriyaki Bawang Bombay 15 Menit",
+              "score": 0.345,
+              "isRelevant": false
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-029",
+              "title": "Semur Kentang Telur Kecap",
+              "score": 0.2902,
+              "isRelevant": false
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-087",
+              "title": "Salmon Panggang Teriyaki Air Fryer 14 Menit",
+              "score": 0.2743,
+              "isRelevant": false
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-123",
+              "title": "Sosis Oseng Mentega Kecap 10 Menit",
+              "score": 0.2581,
+              "isRelevant": false
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-094",
+              "title": "Bakso Bakar Kecap Pedas Air Fryer 12 Menit",
+              "score": 0.25,
+              "isRelevant": false
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-026",
+              "title": "Ayam Kecap Bawang Bombay 1 Wajan",
+              "score": 0.2338,
+              "isRelevant": false
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-091",
+              "title": "Terong Panggang Kecap Bawang Air Fryer",
+              "score": 0.2314,
+              "isRelevant": false
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-108",
+              "title": "Semur Tahu Tempe Kecap Kayu Manis",
+              "score": 0.2297,
+              "isRelevant": false
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-076",
+              "title": "Nasi Sosis Jagung Rice Cooker Anak Kos",
+              "score": 0.227,
+              "isRelevant": false
+            }
+          ],
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "recallAt10": 0,
+          "averagePrecision": 0.0499,
+          "reciprocalRank": 0.0833,
+          "totalRetrieved": 44
+        },
+        {
+          "queryId": "Q03",
+          "query": "nasi rice cooker gurih",
+          "booleanQuery": "\"rice cooker\" AND (nasi OR beras)",
+          "description": "Olahan nasi dan bubur praktis menggunakan rice cooker",
+          "relevantDocCodes": [
+            "DOC-021",
+            "DOC-022",
+            "DOC-023",
+            "DOC-030",
+            "DOC-072",
+            "DOC-073",
+            "DOC-074",
+            "DOC-075",
+            "DOC-076",
+            "DOC-083"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-073",
+              "title": "Nasi Uduk Rice Cooker Pandan Gurih",
+              "score": 0.5685,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-072",
+              "title": "Nasi Kuning Rice Cooker Wangi Serai",
+              "score": 0.5212,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-021",
+              "title": "Nasi Liwet Rice Cooker Daun Salam",
+              "score": 0.5138,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-076",
+              "title": "Nasi Sosis Jagung Rice Cooker Anak Kos",
+              "score": 0.5134,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-075",
+              "title": "Nasi Jamur Saus Tiram Rice Cooker",
+              "score": 0.5032,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-022",
+              "title": "Nasi Tim Ayam Jahe Rice Cooker",
+              "score": 0.4792,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-126",
+              "title": "Telur Kukus Lembut Jahe Rice Cooker",
+              "score": 0.4531,
+              "isRelevant": false
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-074",
+              "title": "Nasi Salmon Mentega Rice Cooker",
+              "score": 0.452,
+              "isRelevant": true
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-083",
+              "title": "Nasi Tim Tahu Jamur Rice Cooker",
+              "score": 0.4296,
+              "isRelevant": true
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-030",
+              "title": "Nasi Udang Saus Tiram Rice Cooker",
+              "score": 0.4224,
+              "isRelevant": true
+            }
+          ],
+          "precisionAt5": 1,
+          "precisionAt10": 0.9,
+          "recallAt10": 0.9,
+          "averagePrecision": 0.9573,
+          "reciprocalRank": 1,
+          "totalRetrieved": 61
+        },
+        {
+          "queryId": "Q04",
+          "query": "panggang renyah air fryer",
+          "booleanQuery": "\"air fryer\" AND renyah",
+          "description": "Hidangan panggang renyah menggunakan air fryer",
+          "relevantDocCodes": [
+            "DOC-017",
+            "DOC-018",
+            "DOC-019",
+            "DOC-020",
+            "DOC-085",
+            "DOC-086",
+            "DOC-089",
+            "DOC-090",
+            "DOC-131"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-085",
+              "title": "Ayam Goreng Kuning Air Fryer Tanpa Minyak Banyak",
+              "score": 0.4176,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-088",
+              "title": "Ubi Jalar Panggang Madu Air Fryer",
+              "score": 0.4092,
+              "isRelevant": false
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-131",
+              "title": "Tahu Isi Sayur Renyah Air Fryer",
+              "score": 0.3978,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-089",
+              "title": "Singkong Bawang Ketumbar Air Fryer",
+              "score": 0.3928,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-095",
+              "title": "Sate Ayam Air Fryer Saus Kacang Kilat",
+              "score": 0.3861,
+              "isRelevant": false
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-094",
+              "title": "Bakso Bakar Kecap Pedas Air Fryer 12 Menit",
+              "score": 0.3859,
+              "isRelevant": false
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-086",
+              "title": "Ikan Lele Crispy Air Fryer Bumbu Ketumbar",
+              "score": 0.3805,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-087",
+              "title": "Salmon Panggang Teriyaki Air Fryer 14 Menit",
+              "score": 0.3771,
+              "isRelevant": false
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-019",
+              "title": "Ayam Panggang Madu Bawang Air Fryer",
+              "score": 0.3681,
+              "isRelevant": true
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-091",
+              "title": "Terong Panggang Kecap Bawang Air Fryer",
+              "score": 0.3572,
+              "isRelevant": false
+            }
+          ],
+          "precisionAt5": 0.6,
+          "precisionAt10": 0.5,
+          "recallAt10": 0.5556,
+          "averagePrecision": 0.6542,
+          "reciprocalRank": 1,
+          "totalRetrieved": 111
+        },
+        {
+          "queryId": "Q05",
+          "query": "salad segar timun tanpa kompor",
+          "booleanQuery": "\"tanpa kompor\" AND timun",
+          "description": "Menu segar tanpa kompor berbahan mentimun / salad",
+          "relevantDocCodes": [
+            "DOC-015",
+            "DOC-016",
+            "DOC-096",
+            "DOC-097",
+            "DOC-100",
+            "DOC-101",
+            "DOC-105",
+            "DOC-132"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-132",
+              "title": "Salad Alpukat Telur Rebus Tomat Tanpa Kompor",
+              "score": 0.4523,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-100",
+              "title": "Acar Segar Timun Wortel Bawang Merah",
+              "score": 0.3661,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-015",
+              "title": "Salad Tuna Timun Jeruk Nipis",
+              "score": 0.3502,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-096",
+              "title": "Sandwich Telur Rebus Timun Tanpa Kompor",
+              "score": 0.2972,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-097",
+              "title": "Rujak Timun Segar Sambal Gula Merah",
+              "score": 0.2309,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-016",
+              "title": "Salad Sayur Saus Kacang Kilat",
+              "score": 0.2264,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-105",
+              "title": "Karedok Sayur Segar Bumbu Kacang Sunda",
+              "score": 0.1902,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-101",
+              "title": "Roti Isi Tuna Pedas Jeruk Nipis Tanpa Kompor",
+              "score": 0.1851,
+              "isRelevant": true
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-098",
+              "title": "Mangkuk Alpukat Pisang Madu Tanpa Kompor",
+              "score": 0.1614,
+              "isRelevant": false
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-099",
+              "title": "Roti Selai Kacang Pisang Madu 5 Menit",
+              "score": 0.1598,
+              "isRelevant": false
+            }
+          ],
+          "precisionAt5": 1,
+          "precisionAt10": 0.8,
+          "recallAt10": 1,
+          "averagePrecision": 1,
+          "reciprocalRank": 1,
+          "totalRetrieved": 77
+        },
+        {
+          "queryId": "Q06",
+          "query": "kuah santan tradisional gurih",
+          "booleanQuery": "santan AND (kuah OR nasi)",
+          "description": "Masakan Nusantara berbumbu santan",
+          "relevantDocCodes": [
+            "DOC-027",
+            "DOC-028",
+            "DOC-037",
+            "DOC-044",
+            "DOC-072",
+            "DOC-073",
+            "DOC-112",
+            "DOC-115",
+            "DOC-133"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-044",
+              "title": "Gulai Nangka Muda Kuah Santan Padang",
+              "score": 0.2599,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-115",
+              "title": "Kolak Ubi Pisang Pandan Kuah Santan",
+              "score": 0.224,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-028",
+              "title": "Opor Ayam Kuah Santan Ringkas",
+              "score": 0.2216,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-027",
+              "title": "Sayur Lodeh Tahu Tempe Santan",
+              "score": 0.2213,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-112",
+              "title": "Kari Ayam Kentang Kuah Santan",
+              "score": 0.2197,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-037",
+              "title": "Soto Betawi Kuah Santan Daging Sapi",
+              "score": 0.2091,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-133",
+              "title": "Singkong Thailand Kuah Santan Pandan",
+              "score": 0.2055,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-072",
+              "title": "Nasi Kuning Rice Cooker Wangi Serai",
+              "score": 0.1583,
+              "isRelevant": true
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-073",
+              "title": "Nasi Uduk Rice Cooker Pandan Gurih",
+              "score": 0.1303,
+              "isRelevant": true
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-041",
+              "title": "Soto Ayam Lamongan Kuah Kuning",
+              "score": 0.1217,
+              "isRelevant": false
+            }
+          ],
+          "precisionAt5": 1,
+          "precisionAt10": 0.9,
+          "recallAt10": 1,
+          "averagePrecision": 1,
+          "reciprocalRank": 1,
+          "totalRetrieved": 83
+        },
+        {
+          "queryId": "Q07",
+          "query": "tempe tahu kecap manis",
+          "booleanQuery": "(tempe OR tahu) AND kecap AND manis",
+          "description": "Lauk tempe atau tahu berbumbu kecap manis",
+          "relevantDocCodes": [
+            "DOC-001",
+            "DOC-007",
+            "DOC-055",
+            "DOC-108",
+            "DOC-127"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-108",
+              "title": "Semur Tahu Tempe Kecap Kayu Manis",
+              "score": 0.6477,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-007",
+              "title": "Tempe Orek Basah Kecap Cabai",
+              "score": 0.4275,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-127",
+              "title": "Tempe Bacem Gula Merah Ketumbar",
+              "score": 0.4223,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-055",
+              "title": "Tumis Kacang Panjang Tempe Kecap",
+              "score": 0.4159,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-027",
+              "title": "Sayur Lodeh Tahu Tempe Santan",
+              "score": 0.3794,
+              "isRelevant": false
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-018",
+              "title": "Tempe Lada Garam Air Fryer",
+              "score": 0.3183,
+              "isRelevant": false
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-001",
+              "title": "Tumis Tahu Telur Kecap Pedas Manis",
+              "score": 0.3106,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-062",
+              "title": "Tempe Mendoan Daun Bawang Hangat",
+              "score": 0.2943,
+              "isRelevant": false
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-061",
+              "title": "Tahu Gejrot Kuah Gula Merah Pedas",
+              "score": 0.2835,
+              "isRelevant": false
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-017",
+              "title": "Tahu Crispy Bawang Putih Air Fryer",
+              "score": 0.28,
+              "isRelevant": false
+            }
+          ],
+          "precisionAt5": 0.8,
+          "precisionAt10": 0.5,
+          "recallAt10": 1,
+          "averagePrecision": 0.9429,
+          "reciprocalRank": 1,
+          "totalRetrieved": 73
+        },
+        {
+          "queryId": "Q08",
+          "query": "jamur tiram tumis sup",
+          "booleanQuery": "jamur AND tiram",
+          "description": "Beragam olahan jamur tiram tumis maupun berkuah",
+          "relevantDocCodes": [
+            "DOC-012",
+            "DOC-046",
+            "DOC-047",
+            "DOC-075",
+            "DOC-083",
+            "DOC-090",
+            "DOC-120",
+            "DOC-125",
+            "DOC-134"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-046",
+              "title": "Sup Jamur Tiram Jahe Bening 12 Menit",
+              "score": 0.5446,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-125",
+              "title": "Tahu Jamur Saus Tiram 12 Menit",
+              "score": 0.5196,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-012",
+              "title": "Tumis Jamur Tiram Cabai Rawit",
+              "score": 0.5032,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-120",
+              "title": "Nasi Goreng Jamur Sawi Vegetarian",
+              "score": 0.4604,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-075",
+              "title": "Nasi Jamur Saus Tiram Rice Cooker",
+              "score": 0.4138,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-090",
+              "title": "Jamur Tiram Crispy Air Fryer 15 Menit",
+              "score": 0.4046,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-083",
+              "title": "Nasi Tim Tahu Jamur Rice Cooker",
+              "score": 0.3593,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-047",
+              "title": "Sup Udang Bengkuang Bihun Kuah Bening",
+              "score": 0.2523,
+              "isRelevant": true
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-039",
+              "title": "Sup Brokoli Tahu Bawang Putih 12 Menit",
+              "score": 0.2441,
+              "isRelevant": false
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-134",
+              "title": "Sup Udang Tomat Asam Pedas 14 Menit",
+              "score": 0.2362,
+              "isRelevant": true
+            }
+          ],
+          "precisionAt5": 1,
+          "precisionAt10": 0.9,
+          "recallAt10": 1,
+          "averagePrecision": 0.9889,
+          "reciprocalRank": 1,
+          "totalRetrieved": 90
+        },
+        {
+          "queryId": "Q09",
+          "query": "mi kwetiau bihun kuah goreng",
+          "booleanQuery": "mi OR kwetiau OR bihun",
+          "description": "Aneka hidangan mi, kwetiau, dan bihun",
+          "relevantDocCodes": [
+            "DOC-008",
+            "DOC-024",
+            "DOC-031",
+            "DOC-041",
+            "DOC-047",
+            "DOC-049",
+            "DOC-077",
+            "DOC-078",
+            "DOC-079",
+            "DOC-080",
+            "DOC-084"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-084",
+              "title": "Kwetiau Siram Kuah Telur Sawi 13 Menit",
+              "score": 0.3837,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-079",
+              "title": "Mi Kuah Jahe Sawi Telur 12 Menit",
+              "score": 0.3375,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-078",
+              "title": "Mi Goreng Jawa Rumahan Kol Tomat",
+              "score": 0.3353,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-008",
+              "title": "Mi Nyemek Telur Sawi Pedas",
+              "score": 0.3334,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-077",
+              "title": "Kwetiau Goreng Udang Tauge 14 Menit",
+              "score": 0.3095,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-080",
+              "title": "Bihun Kuah Bening Ayam Suwir 14 Menit",
+              "score": 0.2956,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-031",
+              "title": "Bihun Goreng Sosis Sawi Rumahan",
+              "score": 0.273,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-049",
+              "title": "Sup Kol Bakso Bihun Bening 13 Menit",
+              "score": 0.203,
+              "isRelevant": true
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-047",
+              "title": "Sup Udang Bengkuang Bihun Kuah Bening",
+              "score": 0.184,
+              "isRelevant": true
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-041",
+              "title": "Soto Ayam Lamongan Kuah Kuning",
+              "score": 0.1832,
+              "isRelevant": true
+            }
+          ],
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "recallAt10": 0.9091,
+          "averagePrecision": 1,
+          "reciprocalRank": 1,
+          "totalRetrieved": 102
+        },
+        {
+          "queryId": "Q10",
+          "query": "ikan tongkol kembung kemangi",
+          "booleanQuery": "ikan AND (kembung OR tongkol OR salmon OR lele)",
+          "description": "Aneka masakan ikan Nusantara (tongkol, kembung, lele, salmon)",
+          "relevantDocCodes": [
+            "DOC-040",
+            "DOC-051",
+            "DOC-064",
+            "DOC-074",
+            "DOC-081",
+            "DOC-086",
+            "DOC-087",
+            "DOC-107",
+            "DOC-129"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-040",
+              "title": "Sop Ikan Kembung Kemangi Asam Segar",
+              "score": 0.5179,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-051",
+              "title": "Tongkol Suwir Kemangi Cabai Rawit",
+              "score": 0.4807,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-081",
+              "title": "Nasi Panggang Tongkol Kemangi 1 Wajan",
+              "score": 0.4672,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-107",
+              "title": "Ikan Tongkol Balado Cabai Merah",
+              "score": 0.4163,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-064",
+              "title": "Ikan Kembung Bumbu Pesmol Kuning",
+              "score": 0.3404,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-070",
+              "title": "Nasi Goreng Teri Medan Kemangi",
+              "score": 0.2094,
+              "isRelevant": false
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-057",
+              "title": "Ayam Rica-Rica Kemangi Khas Manado",
+              "score": 0.1913,
+              "isRelevant": false
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-067",
+              "title": "Tahu Penyet Sambal Terasi Kemangi",
+              "score": 0.1576,
+              "isRelevant": false
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-105",
+              "title": "Karedok Sayur Segar Bumbu Kacang Sunda",
+              "score": 0.1559,
+              "isRelevant": false
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-086",
+              "title": "Ikan Lele Crispy Air Fryer Bumbu Ketumbar",
+              "score": 0.1069,
+              "isRelevant": true
+            }
+          ],
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "recallAt10": 0.6667,
+          "averagePrecision": 0.7885,
+          "reciprocalRank": 1,
+          "totalRetrieved": 18
+        },
+        {
+          "queryId": "Q11",
+          "query": "udang cumi saus tiram",
+          "booleanQuery": "(udang OR cumi) AND NOT santan",
+          "description": "Olahan seafood udang dan cumi tanpa santan",
+          "relevantDocCodes": [
+            "DOC-025",
+            "DOC-030",
+            "DOC-047",
+            "DOC-052",
+            "DOC-054",
+            "DOC-065",
+            "DOC-077",
+            "DOC-118",
+            "DOC-121",
+            "DOC-134",
+            "DOC-135"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-118",
+              "title": "Cumi Saus Tiram Bawang Bombay 12 Menit",
+              "score": 0.6152,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-065",
+              "title": "Udang Saus Asam Manis 15 Menit",
+              "score": 0.435,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-052",
+              "title": "Tumis Cumi Cabai Hijau Tomat",
+              "score": 0.3842,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-121",
+              "title": "Tumis Udang Buncis Cabai Merah 12 Menit",
+              "score": 0.3554,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-047",
+              "title": "Sup Udang Bengkuang Bihun Kuah Bening",
+              "score": 0.3427,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-125",
+              "title": "Tahu Jamur Saus Tiram 12 Menit",
+              "score": 0.3351,
+              "isRelevant": false
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-030",
+              "title": "Nasi Udang Saus Tiram Rice Cooker",
+              "score": 0.3201,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-134",
+              "title": "Sup Udang Tomat Asam Pedas 14 Menit",
+              "score": 0.2724,
+              "isRelevant": true
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-135",
+              "title": "Nasi Goreng Udang Jagung Mentega",
+              "score": 0.2519,
+              "isRelevant": true
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-056",
+              "title": "Tumis Brokoli Ayam Saus Tiram",
+              "score": 0.2501,
+              "isRelevant": false
+            }
+          ],
+          "precisionAt5": 1,
+          "precisionAt10": 0.8,
+          "recallAt10": 0.7273,
+          "averagePrecision": 0.9144,
+          "reciprocalRank": 1,
+          "totalRetrieved": 35
+        },
+        {
+          "queryId": "Q12",
+          "query": "pisang alpukat madu oatmeal tanpa kompor",
+          "booleanQuery": "\"tanpa kompor\" AND (pisang OR alpukat)",
+          "description": "Sarapan dan camilan sehat buah/oatmeal tanpa kompor",
+          "relevantDocCodes": [
+            "DOC-013",
+            "DOC-014",
+            "DOC-098",
+            "DOC-099",
+            "DOC-102",
+            "DOC-132"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-098",
+              "title": "Mangkuk Alpukat Pisang Madu Tanpa Kompor",
+              "score": 0.7687,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-014",
+              "title": "Overnight Oat Pisang Madu",
+              "score": 0.4509,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-099",
+              "title": "Roti Selai Kacang Pisang Madu 5 Menit",
+              "score": 0.4159,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-102",
+              "title": "Overnight Oat Selai Kacang Pisang Bebas Susu",
+              "score": 0.4097,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-132",
+              "title": "Salad Alpukat Telur Rebus Tomat Tanpa Kompor",
+              "score": 0.37,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-093",
+              "title": "Pisang Panggang Madu Keju Air Fryer",
+              "score": 0.341,
+              "isRelevant": false
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-013",
+              "title": "Roti Alpukat Telur Rebus Tanpa Kompor",
+              "score": 0.2787,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-019",
+              "title": "Ayam Panggang Madu Bawang Air Fryer",
+              "score": 0.1897,
+              "isRelevant": false
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-115",
+              "title": "Kolak Ubi Pisang Pandan Kuah Santan",
+              "score": 0.1494,
+              "isRelevant": false
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-096",
+              "title": "Sandwich Telur Rebus Timun Tanpa Kompor",
+              "score": 0.1476,
+              "isRelevant": false
+            }
+          ],
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "recallAt10": 1,
+          "averagePrecision": 0.9762,
+          "reciprocalRank": 1,
+          "totalRetrieved": 58
+        }
+      ]
+    },
+    {
+      "modelKey": "BOOLEAN",
+      "modelName": "Boolean Retrieval (AND / OR / NOT)",
+      "meanPrecisionAt5": 0.8667,
+      "meanPrecisionAt10": 0.7333,
+      "meanRecallAt10": 0.8714,
+      "map": 0.8574,
+      "mrr": 0.8382,
+      "avgRetrievedCount": 10.4167,
+      "perQuery": [
+        {
+          "queryId": "Q01",
+          "query": "sup tahu telur jahe bening",
+          "booleanQuery": "sup AND (tahu OR telur OR jahe) AND bening",
+          "description": "Sup bening hangat berbahan tahu, telur, atau jahe",
+          "relevantDocCodes": [
+            "DOC-002",
+            "DOC-033",
+            "DOC-039",
+            "DOC-046",
+            "DOC-048",
+            "DOC-114",
+            "DOC-122",
+            "DOC-129"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-002",
+              "title": "Sup Tahu Telur Jahe Hangat",
+              "score": 5,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-039",
+              "title": "Sup Brokoli Tahu Bawang Putih 12 Menit",
+              "score": 3,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-046",
+              "title": "Sup Jamur Tiram Jahe Bening 12 Menit",
+              "score": 3,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-122",
+              "title": "Sup Kembang Kol Wortel Jahe 13 Menit",
+              "score": 3,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-114",
+              "title": "Sup Buncis Wortel Telur Bening 14 Menit",
+              "score": 3,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-129",
+              "title": "Sup Salmon Jahe Tomat Bening 14 Menit",
+              "score": 3,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-040",
+              "title": "Sop Ikan Kembung Kemangi Asam Segar",
+              "score": 3,
+              "isRelevant": false
+            }
+          ],
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "recallAt10": 0.75,
+          "averagePrecision": 0.75,
+          "reciprocalRank": 1,
+          "totalRetrieved": 7
+        },
+        {
+          "queryId": "Q02",
+          "query": "telor brambang cabe kecap",
+          "booleanQuery": "telor AND brambang AND cabe",
+          "description": "Uji sinonim lokal (telor, brambang, cabe) pada olahan telur berbumbu",
+          "relevantDocCodes": [
+            "DOC-001",
+            "DOC-004",
+            "DOC-008",
+            "DOC-009",
+            "DOC-032",
+            "DOC-060",
+            "DOC-070"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-009",
+              "title": "Telur Dadar Daun Bawang Renyah",
+              "score": 4,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-004",
+              "title": "Nasi Goreng Kampung Bawang Merah",
+              "score": 4,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-008",
+              "title": "Mi Nyemek Telur Sawi Pedas",
+              "score": 4,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-032",
+              "title": "Telur Ceplok Sambal Tomat Kilat",
+              "score": 4,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-070",
+              "title": "Nasi Goreng Teri Medan Kemangi",
+              "score": 4,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-001",
+              "title": "Tumis Tahu Telur Kecap Pedas Manis",
+              "score": 4,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-060",
+              "title": "Telur Rebus Balado Merah Padang",
+              "score": 4,
+              "isRelevant": true
+            }
+          ],
+          "precisionAt5": 1,
+          "precisionAt10": 0.7,
+          "recallAt10": 1,
+          "averagePrecision": 1,
+          "reciprocalRank": 1,
+          "totalRetrieved": 7
+        },
+        {
+          "queryId": "Q03",
+          "query": "nasi rice cooker gurih",
+          "booleanQuery": "\"rice cooker\" AND (nasi OR beras)",
+          "description": "Olahan nasi dan bubur praktis menggunakan rice cooker",
+          "relevantDocCodes": [
+            "DOC-021",
+            "DOC-022",
+            "DOC-023",
+            "DOC-030",
+            "DOC-072",
+            "DOC-073",
+            "DOC-074",
+            "DOC-075",
+            "DOC-076",
+            "DOC-083"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-076",
+              "title": "Nasi Sosis Jagung Rice Cooker Anak Kos",
+              "score": 3,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-021",
+              "title": "Nasi Liwet Rice Cooker Daun Salam",
+              "score": 3,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-023",
+              "title": "Bubur Ayam Gurih Rice Cooker",
+              "score": 3,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-075",
+              "title": "Nasi Jamur Saus Tiram Rice Cooker",
+              "score": 3,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-022",
+              "title": "Nasi Tim Ayam Jahe Rice Cooker",
+              "score": 3,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-072",
+              "title": "Nasi Kuning Rice Cooker Wangi Serai",
+              "score": 3,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-073",
+              "title": "Nasi Uduk Rice Cooker Pandan Gurih",
+              "score": 3,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-074",
+              "title": "Nasi Salmon Mentega Rice Cooker",
+              "score": 3,
+              "isRelevant": true
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-083",
+              "title": "Nasi Tim Tahu Jamur Rice Cooker",
+              "score": 3,
+              "isRelevant": true
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-030",
+              "title": "Nasi Udang Saus Tiram Rice Cooker",
+              "score": 3,
+              "isRelevant": true
+            }
+          ],
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "recallAt10": 1,
+          "averagePrecision": 1,
+          "reciprocalRank": 1,
+          "totalRetrieved": 11
+        },
+        {
+          "queryId": "Q04",
+          "query": "panggang renyah air fryer",
+          "booleanQuery": "\"air fryer\" AND renyah",
+          "description": "Hidangan panggang renyah menggunakan air fryer",
+          "relevantDocCodes": [
+            "DOC-017",
+            "DOC-018",
+            "DOC-019",
+            "DOC-020",
+            "DOC-085",
+            "DOC-086",
+            "DOC-089",
+            "DOC-090",
+            "DOC-131"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-092",
+              "title": "Roti Tawar Pizza Sosis Keju Air Fryer 10 Menit",
+              "score": 2,
+              "isRelevant": false
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-090",
+              "title": "Jamur Tiram Crispy Air Fryer 15 Menit",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-017",
+              "title": "Tahu Crispy Bawang Putih Air Fryer",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-018",
+              "title": "Tempe Lada Garam Air Fryer",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-131",
+              "title": "Tahu Isi Sayur Renyah Air Fryer",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-020",
+              "title": "Kentang Panggang Keju Air Fryer",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-086",
+              "title": "Ikan Lele Crispy Air Fryer Bumbu Ketumbar",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-089",
+              "title": "Singkong Bawang Ketumbar Air Fryer",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-085",
+              "title": "Ayam Goreng Kuning Air Fryer Tanpa Minyak Banyak",
+              "score": 2,
+              "isRelevant": true
+            }
+          ],
+          "precisionAt5": 0.8,
+          "precisionAt10": 0.8,
+          "recallAt10": 0.8889,
+          "averagePrecision": 0.6857,
+          "reciprocalRank": 0.5,
+          "totalRetrieved": 9
+        },
+        {
+          "queryId": "Q05",
+          "query": "salad segar timun tanpa kompor",
+          "booleanQuery": "\"tanpa kompor\" AND timun",
+          "description": "Menu segar tanpa kompor berbahan mentimun / salad",
+          "relevantDocCodes": [
+            "DOC-015",
+            "DOC-016",
+            "DOC-096",
+            "DOC-097",
+            "DOC-100",
+            "DOC-101",
+            "DOC-105",
+            "DOC-132"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-096",
+              "title": "Sandwich Telur Rebus Timun Tanpa Kompor",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-100",
+              "title": "Acar Segar Timun Wortel Bawang Merah",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-101",
+              "title": "Roti Isi Tuna Pedas Jeruk Nipis Tanpa Kompor",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-132",
+              "title": "Salad Alpukat Telur Rebus Tomat Tanpa Kompor",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-015",
+              "title": "Salad Tuna Timun Jeruk Nipis",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-097",
+              "title": "Rujak Timun Segar Sambal Gula Merah",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-016",
+              "title": "Salad Sayur Saus Kacang Kilat",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-105",
+              "title": "Karedok Sayur Segar Bumbu Kacang Sunda",
+              "score": 2,
+              "isRelevant": true
+            }
+          ],
+          "precisionAt5": 1,
+          "precisionAt10": 0.8,
+          "recallAt10": 1,
+          "averagePrecision": 1,
+          "reciprocalRank": 1,
+          "totalRetrieved": 8
+        },
+        {
+          "queryId": "Q06",
+          "query": "kuah santan tradisional gurih",
+          "booleanQuery": "santan AND (kuah OR nasi)",
+          "description": "Masakan Nusantara berbumbu santan",
+          "relevantDocCodes": [
+            "DOC-027",
+            "DOC-028",
+            "DOC-037",
+            "DOC-044",
+            "DOC-072",
+            "DOC-073",
+            "DOC-112",
+            "DOC-115",
+            "DOC-133"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-100",
+              "title": "Acar Segar Timun Wortel Bawang Merah",
+              "score": 2,
+              "isRelevant": false
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-033",
+              "title": "Sup Tomat Telur Hangat 10 Menit",
+              "score": 2,
+              "isRelevant": false
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-002",
+              "title": "Sup Tahu Telur Jahe Hangat",
+              "score": 2,
+              "isRelevant": false
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-039",
+              "title": "Sup Brokoli Tahu Bawang Putih 12 Menit",
+              "score": 2,
+              "isRelevant": false
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-046",
+              "title": "Sup Jamur Tiram Jahe Bening 12 Menit",
+              "score": 2,
+              "isRelevant": false
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-079",
+              "title": "Mi Kuah Jahe Sawi Telur 12 Menit",
+              "score": 2,
+              "isRelevant": false
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-084",
+              "title": "Kwetiau Siram Kuah Telur Sawi 13 Menit",
+              "score": 2,
+              "isRelevant": false
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-122",
+              "title": "Sup Kembang Kol Wortel Jahe 13 Menit",
+              "score": 2,
+              "isRelevant": false
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-006",
+              "title": "Sayur Bening Bayam Jagung Manis",
+              "score": 2,
+              "isRelevant": false
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-080",
+              "title": "Bihun Kuah Bening Ayam Suwir 14 Menit",
+              "score": 2,
+              "isRelevant": false
+            }
+          ],
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "recallAt10": 0,
+          "averagePrecision": 0.1912,
+          "reciprocalRank": 0.0588,
+          "totalRetrieved": 31
+        },
+        {
+          "queryId": "Q07",
+          "query": "tempe tahu kecap manis",
+          "booleanQuery": "(tempe OR tahu) AND kecap AND manis",
+          "description": "Lauk tempe atau tahu berbumbu kecap manis",
+          "relevantDocCodes": [
+            "DOC-001",
+            "DOC-007",
+            "DOC-055",
+            "DOC-108",
+            "DOC-127"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-108",
+              "title": "Semur Tahu Tempe Kecap Kayu Manis",
+              "score": 4,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-001",
+              "title": "Tumis Tahu Telur Kecap Pedas Manis",
+              "score": 3,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-007",
+              "title": "Tempe Orek Basah Kecap Cabai",
+              "score": 3,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-055",
+              "title": "Tumis Kacang Panjang Tempe Kecap",
+              "score": 3,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-061",
+              "title": "Tahu Gejrot Kuah Gula Merah Pedas",
+              "score": 3,
+              "isRelevant": false
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-127",
+              "title": "Tempe Bacem Gula Merah Ketumbar",
+              "score": 3,
+              "isRelevant": true
+            }
+          ],
+          "precisionAt5": 0.8,
+          "precisionAt10": 0.5,
+          "recallAt10": 1,
+          "averagePrecision": 0.9667,
+          "reciprocalRank": 1,
+          "totalRetrieved": 6
+        },
+        {
+          "queryId": "Q08",
+          "query": "jamur tiram tumis sup",
+          "booleanQuery": "jamur AND tiram",
+          "description": "Beragam olahan jamur tiram tumis maupun berkuah",
+          "relevantDocCodes": [
+            "DOC-012",
+            "DOC-046",
+            "DOC-047",
+            "DOC-075",
+            "DOC-083",
+            "DOC-090",
+            "DOC-120",
+            "DOC-125",
+            "DOC-134"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-005",
+              "title": "Cah Kangkung Saus Tiram Bawang Putih",
+              "score": 2,
+              "isRelevant": false
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-046",
+              "title": "Sup Jamur Tiram Jahe Bening 12 Menit",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-125",
+              "title": "Tahu Jamur Saus Tiram 12 Menit",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-012",
+              "title": "Tumis Jamur Tiram Cabai Rawit",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-120",
+              "title": "Nasi Goreng Jamur Sawi Vegetarian",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-134",
+              "title": "Sup Udang Tomat Asam Pedas 14 Menit",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-090",
+              "title": "Jamur Tiram Crispy Air Fryer 15 Menit",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-047",
+              "title": "Sup Udang Bengkuang Bihun Kuah Bening",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-075",
+              "title": "Nasi Jamur Saus Tiram Rice Cooker",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-083",
+              "title": "Nasi Tim Tahu Jamur Rice Cooker",
+              "score": 2,
+              "isRelevant": true
+            }
+          ],
+          "precisionAt5": 0.8,
+          "precisionAt10": 0.9,
+          "recallAt10": 1,
+          "averagePrecision": 0.7857,
+          "reciprocalRank": 0.5,
+          "totalRetrieved": 10
+        },
+        {
+          "queryId": "Q09",
+          "query": "mi kwetiau bihun kuah goreng",
+          "booleanQuery": "mi OR kwetiau OR bihun",
+          "description": "Aneka hidangan mi, kwetiau, dan bihun",
+          "relevantDocCodes": [
+            "DOC-008",
+            "DOC-024",
+            "DOC-031",
+            "DOC-041",
+            "DOC-047",
+            "DOC-049",
+            "DOC-077",
+            "DOC-078",
+            "DOC-079",
+            "DOC-080",
+            "DOC-084"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-079",
+              "title": "Mi Kuah Jahe Sawi Telur 12 Menit",
+              "score": 1,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-049",
+              "title": "Sup Kol Bakso Bihun Bening 13 Menit",
+              "score": 1,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-084",
+              "title": "Kwetiau Siram Kuah Telur Sawi 13 Menit",
+              "score": 1,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-008",
+              "title": "Mi Nyemek Telur Sawi Pedas",
+              "score": 1,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-077",
+              "title": "Kwetiau Goreng Udang Tauge 14 Menit",
+              "score": 1,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-080",
+              "title": "Bihun Kuah Bening Ayam Suwir 14 Menit",
+              "score": 1,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-031",
+              "title": "Bihun Goreng Sosis Sawi Rumahan",
+              "score": 1,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-078",
+              "title": "Mi Goreng Jawa Rumahan Kol Tomat",
+              "score": 1,
+              "isRelevant": true
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-024",
+              "title": "Sup Bakso Wortel Bihun Hangat",
+              "score": 1,
+              "isRelevant": true
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-047",
+              "title": "Sup Udang Bengkuang Bihun Kuah Bening",
+              "score": 1,
+              "isRelevant": true
+            }
+          ],
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "recallAt10": 0.9091,
+          "averagePrecision": 1,
+          "reciprocalRank": 1,
+          "totalRetrieved": 11
+        },
+        {
+          "queryId": "Q10",
+          "query": "ikan tongkol kembung kemangi",
+          "booleanQuery": "ikan AND (kembung OR tongkol OR salmon OR lele)",
+          "description": "Aneka masakan ikan Nusantara (tongkol, kembung, lele, salmon)",
+          "relevantDocCodes": [
+            "DOC-040",
+            "DOC-051",
+            "DOC-064",
+            "DOC-074",
+            "DOC-081",
+            "DOC-086",
+            "DOC-087",
+            "DOC-107",
+            "DOC-129"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-087",
+              "title": "Salmon Panggang Teriyaki Air Fryer 14 Menit",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-129",
+              "title": "Sup Salmon Jahe Tomat Bening 14 Menit",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-107",
+              "title": "Ikan Tongkol Balado Cabai Merah",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-040",
+              "title": "Sop Ikan Kembung Kemangi Asam Segar",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-051",
+              "title": "Tongkol Suwir Kemangi Cabai Rawit",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-081",
+              "title": "Nasi Panggang Tongkol Kemangi 1 Wajan",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-086",
+              "title": "Ikan Lele Crispy Air Fryer Bumbu Ketumbar",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-064",
+              "title": "Ikan Kembung Bumbu Pesmol Kuning",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-074",
+              "title": "Nasi Salmon Mentega Rice Cooker",
+              "score": 2,
+              "isRelevant": true
+            }
+          ],
+          "precisionAt5": 1,
+          "precisionAt10": 0.9,
+          "recallAt10": 1,
+          "averagePrecision": 1,
+          "reciprocalRank": 1,
+          "totalRetrieved": 9
+        },
+        {
+          "queryId": "Q11",
+          "query": "udang cumi saus tiram",
+          "booleanQuery": "(udang OR cumi) AND NOT santan",
+          "description": "Olahan seafood udang dan cumi tanpa santan",
+          "relevantDocCodes": [
+            "DOC-025",
+            "DOC-030",
+            "DOC-047",
+            "DOC-052",
+            "DOC-054",
+            "DOC-065",
+            "DOC-077",
+            "DOC-118",
+            "DOC-121",
+            "DOC-134",
+            "DOC-135"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-118",
+              "title": "Cumi Saus Tiram Bawang Bombay 12 Menit",
+              "score": 1,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-121",
+              "title": "Tumis Udang Buncis Cabai Merah 12 Menit",
+              "score": 1,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-135",
+              "title": "Nasi Goreng Udang Jagung Mentega",
+              "score": 1,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-077",
+              "title": "Kwetiau Goreng Udang Tauge 14 Menit",
+              "score": 1,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-134",
+              "title": "Sup Udang Tomat Asam Pedas 14 Menit",
+              "score": 1,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-054",
+              "title": "Tumis Labu Siam Udang Kupas",
+              "score": 1,
+              "isRelevant": true
+            },
+            {
+              "rank": 7,
+              "docCode": "DOC-065",
+              "title": "Udang Saus Asam Manis 15 Menit",
+              "score": 1,
+              "isRelevant": true
+            },
+            {
+              "rank": 8,
+              "docCode": "DOC-025",
+              "title": "Udang Tumis Mentega Bawang Putih",
+              "score": 1,
+              "isRelevant": true
+            },
+            {
+              "rank": 9,
+              "docCode": "DOC-052",
+              "title": "Tumis Cumi Cabai Hijau Tomat",
+              "score": 1,
+              "isRelevant": true
+            },
+            {
+              "rank": 10,
+              "docCode": "DOC-030",
+              "title": "Nasi Udang Saus Tiram Rice Cooker",
+              "score": 1,
+              "isRelevant": true
+            }
+          ],
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "recallAt10": 0.9091,
+          "averagePrecision": 0.9091,
+          "reciprocalRank": 1,
+          "totalRetrieved": 10
+        },
+        {
+          "queryId": "Q12",
+          "query": "pisang alpukat madu oatmeal tanpa kompor",
+          "booleanQuery": "\"tanpa kompor\" AND (pisang OR alpukat)",
+          "description": "Sarapan dan camilan sehat buah/oatmeal tanpa kompor",
+          "relevantDocCodes": [
+            "DOC-013",
+            "DOC-014",
+            "DOC-098",
+            "DOC-099",
+            "DOC-102",
+            "DOC-132"
+          ],
+          "retrievedTop10": [
+            {
+              "rank": 1,
+              "docCode": "DOC-098",
+              "title": "Mangkuk Alpukat Pisang Madu Tanpa Kompor",
+              "score": 3,
+              "isRelevant": true
+            },
+            {
+              "rank": 2,
+              "docCode": "DOC-099",
+              "title": "Roti Selai Kacang Pisang Madu 5 Menit",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 3,
+              "docCode": "DOC-102",
+              "title": "Overnight Oat Selai Kacang Pisang Bebas Susu",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 4,
+              "docCode": "DOC-014",
+              "title": "Overnight Oat Pisang Madu",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 5,
+              "docCode": "DOC-132",
+              "title": "Salad Alpukat Telur Rebus Tomat Tanpa Kompor",
+              "score": 2,
+              "isRelevant": true
+            },
+            {
+              "rank": 6,
+              "docCode": "DOC-013",
+              "title": "Roti Alpukat Telur Rebus Tanpa Kompor",
+              "score": 2,
+              "isRelevant": true
+            }
+          ],
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "recallAt10": 1,
+          "averagePrecision": 1,
+          "reciprocalRank": 1,
+          "totalRetrieved": 6
+        }
+      ]
+    }
+  ],
+  "samplePreprocessing": {
+    "docCode": "DOC-001",
+    "title": "Tumis Tahu Telur Kecap Pedas Manis",
+    "trace": {
+      "raw": "Tumis Tahu Telur Kecap Pedas Manis. Lauk rumahan tinggi protein dalam satu wajan, pas untuk makan malam cepat. Bahan: Telur ayam, Tahu putih, Kecap manis, Bawang merah, Bawang putih.",
+      "caseFolded": "tumis tahu telur kecap pedas manis. lauk rumahan tinggi protein dalam satu wajan, pas untuk makan malam cepat. bahan: telur ayam, tahu putih, kecap manis, bawang merah, bawang putih.",
+      "normalized": "tumis tahu telur kecap pedas manis lauk rumahan tinggi protein dalam satu wajan pas untuk makan malam cepat bahan telur ayam tahu putih kecap manis bawang merah bawang putih",
+      "tokens": [
+        "tumis",
+        "tahu",
+        "telur",
+        "kecap",
+        "pedas",
+        "manis",
+        "lauk",
+        "rumahan",
+        "tinggi",
+        "protein",
+        "dalam",
+        "satu",
+        "wajan",
+        "pas",
+        "untuk",
+        "makan",
+        "malam",
+        "cepat",
+        "bahan",
+        "telur",
+        "ayam",
+        "tahu",
+        "putih",
+        "kecap",
+        "manis",
+        "bawang",
+        "merah",
+        "bawang",
+        "putih"
+      ],
+      "withoutStopwords": [
+        "tumis",
+        "tahu",
+        "telur",
+        "kecap",
+        "pedas",
+        "manis",
+        "lauk",
+        "rumahan",
+        "tinggi",
+        "protein",
+        "wajan",
+        "pas",
+        "makan",
+        "malam",
+        "cepat",
+        "bahan",
+        "telur",
+        "ayam",
+        "tahu",
+        "putih",
+        "kecap",
+        "manis",
+        "bawang",
+        "merah",
+        "bawang",
+        "putih"
+      ],
+      "stemmed": [
+        "tumis",
+        "tahu",
+        "telur",
+        "kecap",
+        "pedas",
+        "manis",
+        "lauk",
+        "rumah",
+        "tinggi",
+        "protein",
+        "wajan",
+        "pas",
+        "makan",
+        "malam",
+        "cepat",
+        "bahan",
+        "telur",
+        "ayam",
+        "tahu",
+        "putih",
+        "kecap",
+        "manis",
+        "bawang",
+        "merah",
+        "bawang",
+        "putih"
+      ]
+    }
+  }
+}

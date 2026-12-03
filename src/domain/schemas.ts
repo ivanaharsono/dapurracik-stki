@@ -65,6 +65,40 @@ export const SuggestQuerySchema = z.object({
   limit: z.number().int().min(1).max(20).default(8),
 });
 
+export const IrMethodSchema = z.enum(["VSM", "BOOLEAN", "BM25"]);
+
+export const IrTopKSchema = z
+  .union([z.literal(5), z.literal(10), z.literal(0)])
+  .default(10);
+
+export const IrSearchQuerySchema = z.object({
+  q: z.string().max(240).default(""),
+  method: IrMethodSchema.default("VSM"),
+  topK: IrTopKSchema,
+});
+
+export function parseIrSearchUrlParams(params: URLSearchParams) {
+  const methodRaw = params.get("method");
+  const topKRaw = params.get("topK");
+  const topKNum =
+    topKRaw === null || topKRaw === "" ? 10 : Number(topKRaw);
+
+  return IrSearchQuerySchema.safeParse({
+    q: params.get("q") ?? "",
+    method: methodRaw ? methodRaw.toUpperCase() : "VSM",
+    topK: topKNum,
+  });
+}
+
+export const RecipeSlugSchema = z.object({
+  slug: z
+    .string()
+    .trim()
+    .min(1)
+    .max(160)
+    .regex(/^[a-z0-9-]+$/, "Format slug resep tidak valid"),
+});
+
 export interface ApiErrorBody {
   error: {
     code: string;

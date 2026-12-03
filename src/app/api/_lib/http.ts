@@ -1,0 +1,20 @@
+import { NextResponse } from "next/server";
+import type { ApiErrorBody } from "@/domain/schemas";
+
+export function jsonError(
+  status: number,
+  code: string,
+  message: string,
+  details?: unknown
+): NextResponse<ApiErrorBody> {
+  return NextResponse.json(
+    {
+      error: {
+        code,
+        message,
+        ...(details !== undefined ? { details } : {}),
+      },
+    },
+    { status }
+  );
+}
