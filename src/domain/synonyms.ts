@@ -62,11 +62,87 @@ export const INGREDIENT_SYNONYM_MAP: CanonicalTermEntry[] = [
   { slug: "madu", canonicalName: "Madu", synonyms: ["madu"] },
   { slug: "kaldu-jamur", canonicalName: "Kaldu jamur", synonyms: ["kaldu", "kaldu jamur", "kaldu ayam", "penyedap"] },
   { slug: "garam", canonicalName: "Garam", synonyms: ["garam"] },
-  { slug: "gula-pasir", canonicalName: "Gula pasir", synonyms: ["gula", "gula pasir", "gula merah"] },
+  { slug: "gula-pasir", canonicalName: "Gula pasir", synonyms: ["gula", "gula pasir"] },
   { slug: "lada-putih", canonicalName: "Lada putih", synonyms: ["lada", "merica", "lada putih", "lada hitam"] },
   { slug: "minyak-goreng", canonicalName: "Minyak goreng", synonyms: ["minyak", "minyak goreng", "minyak sayur"] },
   { slug: "air", canonicalName: "Air", synonyms: ["air", "air matang", "air panas"] },
+  { slug: "daging-sapi", canonicalName: "Daging sapi", synonyms: ["sapi", "daging sapi", "has dalam", "sandung lamur", "tetelan"] },
+  { slug: "ikan-kembung", canonicalName: "Ikan kembung", synonyms: ["ikan kembung", "kembung", "ikan"] },
+  { slug: "ikan-tongkol", canonicalName: "Ikan tongkol pindang", synonyms: ["tongkol", "ikan tongkol", "pindang tongkol", "cakalang"] },
+  { slug: "ikan-teri", canonicalName: "Ikan teri medan", synonyms: ["teri", "ikan teri", "teri medan", "teri nasi"] },
+  { slug: "cumi", canonicalName: "Cumi segar", synonyms: ["cumi", "cumi segar", "cumi asin", "sotong"] },
+  { slug: "ikan-salmon", canonicalName: "Fillet ikan salmon", synonyms: ["salmon", "ikan salmon", "fillet salmon"] },
+  { slug: "ikan-lele", canonicalName: "Ikan lele", synonyms: ["lele", "ikan lele"] },
+  { slug: "terong", canonicalName: "Terong ungu", synonyms: ["terong", "terong ungu", "terung"] },
+  { slug: "labu-siam", canonicalName: "Labu siam", synonyms: ["labu siam", "jipang", "manisa"] },
+  { slug: "kacang-panjang", canonicalName: "Kacang panjang", synonyms: ["kacang panjang"] },
+  { slug: "brokoli", canonicalName: "Brokoli", synonyms: ["brokoli", "broccoli"] },
+  { slug: "kembang-kol", canonicalName: "Kembang kol", synonyms: ["kembang kol", "bunga kol", "cauliflower"] },
+  { slug: "pare", canonicalName: "Pare", synonyms: ["pare", "paria"] },
+  { slug: "daun-kemangi", canonicalName: "Daun kemangi", synonyms: ["kemangi", "daun kemangi"] },
+  { slug: "seledri", canonicalName: "Daun seledri", synonyms: ["seledri", "daun seledri"] },
+  { slug: "nangka-muda", canonicalName: "Nangka muda", synonyms: ["nangka", "nangka muda", "gori"] },
+  { slug: "singkong", canonicalName: "Singkong", synonyms: ["singkong", "ketela pohon", "ubi kayu"] },
+  { slug: "ubi-jalar", canonicalName: "Ubi jalar", synonyms: ["ubi", "ubi jalar", "ubi manis", "ubi cilembu"] },
+  { slug: "kwetiau", canonicalName: "Kwetiau basah", synonyms: ["kwetiau", "kwetiaw"] },
+  { slug: "tepung-beras", canonicalName: "Tepung beras", synonyms: ["tepung beras"] },
+  { slug: "lengkuas", canonicalName: "Lengkuas", synonyms: ["lengkuas", "laos"] },
+  { slug: "kemiri", canonicalName: "Kemiri sangrai", synonyms: ["kemiri", "kemiri sangrai"] },
+  { slug: "ketumbar", canonicalName: "Ketumbar bubuk", synonyms: ["ketumbar", "ketumbar bubuk"] },
+  { slug: "asam-jawa", canonicalName: "Asam jawa", synonyms: ["asam jawa", "asem", "asem jawa"] },
+  { slug: "gula-merah", canonicalName: "Gula merah", synonyms: ["gula merah", "gula jawa", "gula aren"] },
+  { slug: "kluwek", canonicalName: "Kluwek", synonyms: ["kluwek", "keluak", "kluwak"] },
+  { slug: "kayu-manis", canonicalName: "Kayu manis", synonyms: ["kayu manis", "cinnamon"] },
+  { slug: "daun-pandan", canonicalName: "Daun pandan", synonyms: ["pandan", "daun pandan"] },
+  { slug: "cabai-hijau", canonicalName: "Cabai hijau besar", synonyms: ["cabai hijau", "cabe hijau", "cabe ijo", "cabai ijo"] },
+  { slug: "petai", canonicalName: "Petai kupas", synonyms: ["petai", "pete"] },
+  { slug: "saus-tomat", canonicalName: "Saus tomat", synonyms: ["saus tomat", "saos tomat"] },
+  { slug: "bawang-goreng", canonicalName: "Bawang merah goreng", synonyms: ["bawang goreng"] },
+  { slug: "sambal-matah", canonicalName: "Minyak kelapa", synonyms: ["minyak kelapa", "coconut oil"] },
 ];
+
+export const DEFAULT_PANTRY_STAPLES = [
+  "garam",
+  "gula-pasir",
+  "lada-putih",
+  "minyak-goreng",
+  "air",
+] as const;
+
+export const DEFAULT_PANTRY_STAPLE_SET = new Set<string>(DEFAULT_PANTRY_STAPLES);
+
+export const EXCLUSION_GROUP_MAP: Record<string, string[]> = {
+  susu: ["susu-cair", "keju-cheddar", "mentega", "yogurt"],
+  dairy: ["susu-cair", "keju-cheddar", "mentega", "yogurt"],
+  keju: ["keju-cheddar"],
+  kacang: ["kacang-tanah", "kemiri"],
+  cabai: ["cabai-rawit", "cabai-merah", "cabai-hijau"],
+  cabe: ["cabai-rawit", "cabai-merah", "cabai-hijau"],
+  pedas: ["cabai-rawit", "cabai-merah", "cabai-hijau", "saus-sambal"],
+  seafood: [
+    "udang",
+    "cumi",
+    "ikan-tuna",
+    "ikan-kembung",
+    "ikan-tongkol",
+    "ikan-teri",
+    "ikan-salmon",
+    "ikan-lele",
+    "terasi",
+    "saus-tiram",
+  ],
+  bawang: ["bawang-merah", "bawang-putih", "bawang-bombay"],
+  daging: ["ayam", "daging-sapi", "bakso", "sosis", "kornet"],
+  gluten: ["tepung-terigu", "mi-telur", "roti-tawar"],
+};
+
+export function resolveExclusionSlugs(rawTerm: string): string[] {
+  const cleaned = cleanText(rawTerm);
+  if (!cleaned) return [];
+  if (EXCLUSION_GROUP_MAP[cleaned]) return EXCLUSION_GROUP_MAP[cleaned];
+  const single = normalizeIngredientTerm(cleaned);
+  return single ? [single] : [];
+}
 
 export function cleanText(raw: string): string {
   return raw
