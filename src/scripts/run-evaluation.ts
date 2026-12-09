@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { execFileSync } from "node:child_process";
 import { pool } from "@/db";
 import { getAllPublishedRecipes } from "@/db/repository";
 import { getSeedCorpusRecipes } from "@/ir/corpus-loader";
@@ -23,6 +24,23 @@ async function main() {
   }
 
   console.log(`Menjalankan evaluasi 12 query pada ${recipes.length} dokumen (${source})...`);
+  if (recipes.length !== 136) {
+    throw new Error(`Korpus evaluasi harus 136 dokumen, ditemukan ${recipes.length}.`);
+  }
+  const docCodes = recipes.map((recipe) => recipe.docCode).sort();
+  const expectedDocCodes = Array.from({ length: 136 }, (_, index) =>
+    `DOC-${String(index + 1).padStart(3, "0")}`
+  );
+  if (docCodes.join("|") !== expectedDocCodes.join("|")) {
+    throw new Error("Korpus evaluasi tidak memiliki rangkaian DOC-001 sampai DOC-136 yang lengkap.");
+  }
+  let commitHash = "unknown";
+  try {
+    commitHash = execFileSync("git", ["rev-parse", "HEAD"], { encoding: "utf8" }).trim();
+  } catch {
+    commitHash = "git metadata unavailable";
+  }
+  console.log(`Commit: ${commitHash}`);
   const report = runIrEvaluation(recipes);
 
   const outDir = path.join(process.cwd(), "dataset");

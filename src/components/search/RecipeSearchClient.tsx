@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useState, type KeyboardEvent } from "react";
-import type { IngredientSuggestion, RankedRecipe, RecipeDetail } from "@/domain/types";
+import type { IngredientSuggestion, IrSearchHit, IrSearchResponse, RankedRecipe, RecipeDetail, RetrievalMethod, TopKOption } from "@/domain/types";
 import { BUDGET_LABELS, DIETARY_LABELS, DURATION_LABELS, EQUIPMENT_LABELS } from "@/domain/types";
 import { SearchIcon } from "@/components/icons";
 import MobileFilterSheet from "./MobileFilterSheet";
@@ -9,7 +9,9 @@ import type { RecipeSearchFilters } from "./MobileFilterSheet";
 import RecipeCard from "./RecipeCard";
 
 type Props = { initialRecipes: RecipeDetail[] };
-type DisplayRecipe = { recipe: RecipeDetail };
+type DisplayRecipe =
+  | { type: "PANTRY"; result: RankedRecipe }
+  | { type: "IR"; result: IrSearchHit };
 
 const QUICK_INGREDIENTS = ["Telur ayam", "Tahu putih", "Tempe", "Ayam", "Cabai rawit"];
 const EQUIPMENT = Object.entries(EQUIPMENT_LABELS) as Array<[keyof typeof EQUIPMENT_LABELS, string]>;
@@ -17,7 +19,18 @@ const DIETS = Object.entries(DIETARY_LABELS) as Array<[keyof typeof DIETARY_LABE
 
 export default function RecipeSearchClient({ initialRecipes }: Props) {
   const [query, setQuery] = useState("");
-  const [recipes, setRecipes] = useState<DisplayRecipe[]>(() => initialRecipes.map((recipe) => ({ recipe })));
+  const [recipes, setRecipes] = useState<DisplayRecipe[]>(() => initialRecipes.map((recipe) => ({
+    type: "PANTRY",
+    result: {
+      recipe,
+      matchPercentage: null,
+      matchedCount: 0,
+      totalScoredCount: recipe.ingredients.length,
+      matchedSlugs: [],
+      missingIngredients: [],
+      textScore: 0,
+    },
+  })));
   const [hasSearched, setHasSearched] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
@@ -32,6 +45,11 @@ export default function RecipeSearchClient({ initialRecipes }: Props) {
   const [budget, setBudget] = useState("");
   const [exclude, setExclude] = useState("");
   const [filterOpen, setFilterOpen] = useState(false);
+  const [searchMode, setSearchMode] = useState<"PANTRY" | "IR">("PANTRY");
+  const [irMethod, setIrMethod] = useState<Exclude<RetrievalMethod, "PANTRY">>("VSM");
+  const [topK, setTopK] = useState<TopKOption>(10);
+  const [irHits, setIrHits] = useState<IrSearchHit[]>([]);
+  const [irMeta, setIrMeta] = useState<IrSearchResponse | null>(null);
   const filtersForSheet: RecipeSearchFilters = { duration, equipment, diet, budget, exclude };
 
   const filters = useMemo(() => {
@@ -49,6 +67,24 @@ export default function RecipeSearchClient({ initialRecipes }: Props) {
     setError("");
     setHasSearched(true);
     try {
+      if (searchMode === "IR") {
+        const params = new URLSearchParams({
+          q: nextQuery,
+          method: irMethod,
+          topK: String(topK),
+        });
+        const response = await fetch(`/api/ir/search?${params}`);
+        if (!response.ok) {
+          const body = await response.json() as { error?: { message?: string } };
+          throw new Error(body.error?.message ?? "Pencarian IR tidak dapat dimuat.");
+        }
+        const body = await response.json() as IrSearchResponse;
+        setIrMeta(body);
+        setIrHits(body.hits);
+        setRecipes(body.hits.map((result) => ({ type: "IR", result })));
+        return;
+      }
+
       const params = new URLSearchParams({
         q: nextQuery,
         pantry: pantry.map((item) => item.slug).join(","),
@@ -73,13 +109,15 @@ export default function RecipeSearchClient({ initialRecipes }: Props) {
         totalMatches: number;
       };
       const results = body.items.length ? body.items : body.fallback?.items ?? [];
-      setRecipes(results.map((item) => ({ recipe: item.recipe })));
+      setIrMeta(null);
+      setIrHits([]);
+      setRecipes(results.map((result) => ({ type: "PANTRY", result })));
     } catch (reason) {
       setError(reason instanceof Error ? reason.message : "Terjadi kesalahan saat mencari resep.");
     } finally {
       setLoading(false);
     }
-  }, [query, pantry, assumeStaples, duration, equipment, diet, budget, exclude]);
+  }, [query, pantry, assumeStaples, duration, equipment, diet, budget, exclude, searchMode, irMethod, topK]);
 
   useEffect(() => {
     if (!ingredientText.trim()) {
@@ -159,6 +197,64 @@ export default function RecipeSearchClient({ initialRecipes }: Props) {
           <button className="primary-button" type="submit" disabled={loading}><SearchIcon width={20} height={20} />Cari</button>
         </form>
 
+        <section aria-labelledby="ir-search-heading" style={{ marginTop: 20, border: "1px solid var(--border-hairline)", borderRadius: 12, background: "var(--bg-surface)", padding: 16 }}>
+          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12, flexWrap: "wrap" }}>
+            <h2 id="ir-search-heading" style={{ fontSize: 18, margin: 0 }}>Pencarian metode IR</h2>
+            <label style={{ display: "inline-flex", alignItems: "center", gap: 8, minHeight: 44 }}>
+              <span>Gunakan IR</span>
+              <input
+                type="checkbox"
+                checked={searchMode === "IR"}
+                onChange={(event) => {
+                  setSearchMode(event.target.checked ? "IR" : "PANTRY");
+                  setIrMeta(null);
+                  setIrHits([]);
+                  setRecipes(initialRecipes.map((recipe) => ({
+                    type: "PANTRY",
+                    result: {
+                      recipe,
+                      matchPercentage: null,
+                      matchedCount: 0,
+                      totalScoredCount: recipe.ingredients.length,
+                      matchedSlugs: [],
+                      missingIngredients: [],
+                      textScore: 0,
+                    },
+                  })));
+                  setHasSearched(false);
+                }}
+                style={{ width: 22, height: 22 }}
+              />
+            </label>
+          </div>
+          {searchMode === "IR" && (
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(150px, 1fr))", gap: 12, marginTop: 12 }}>
+              <label>
+                Metode
+                <select className="control" style={{ width: "100%", display: "block" }} value={irMethod} onChange={(event) => setIrMethod(event.target.value as Exclude<RetrievalMethod, "PANTRY">)}>
+                  <option value="VSM">VSM (TF-IDF + Cosine)</option>
+                  <option value="BOOLEAN">Boolean Retrieval</option>
+                  <option value="BM25">Okapi BM25</option>
+                </select>
+              </label>
+              <label>
+                Jumlah hasil
+                <select className="control" style={{ width: "100%", display: "block" }} value={topK} onChange={(event) => setTopK(Number(event.target.value) as TopKOption)}>
+                  <option value={5}>Top-5</option>
+                  <option value={10}>Top-10</option>
+                  <option value={0}>Semua</option>
+                </select>
+              </label>
+            </div>
+          )}
+          {irMeta && (
+            <p className="tabular" style={{ margin: "12px 0 0", color: "var(--text-muted)", fontSize: 14 }}>
+              Metode {irMeta.method} · {irMeta.totalMatched} dokumen dari {irMeta.totalCorpusDocs} ditemukan
+              {irMeta.elapsedMs >= 0 ? ` · ${irMeta.elapsedMs.toFixed(2)} ms` : ""}
+            </p>
+          )}
+        </section>
+
         <section aria-labelledby="pantry-heading" style={{ borderTop: "1px solid var(--border-hairline)", paddingTop: 16, marginTop: 20 }}>
           <h2 id="pantry-heading" style={{ fontSize: 18, margin: "0 0 8px" }}>Punya bahan tertentu?</h2>
           <div style={{ display: "flex", gap: 8, flexWrap: "wrap", marginBottom: 12 }}>
@@ -235,7 +331,9 @@ export default function RecipeSearchClient({ initialRecipes }: Props) {
       <section aria-labelledby="results-heading" style={{ paddingBottom: 40 }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", gap: 12, flexWrap: "wrap" }}>
           <h2 id="results-heading" style={{ fontSize: 20, margin: "0 0 16px" }}>{hasSearched ? "Hasil pencarian" : "Inspirasi resep"}</h2>
-          {!loading && !error && <span style={{ color: "var(--text-muted)" }}>{recipes.length} resep</span>}
+          {!loading && !error && <span className="tabular" style={{ color: "var(--text-muted)" }}>
+            {irMeta ? `${irMeta.totalMatched} dokumen` : `${recipes.length} resep`}
+          </span>}
         </div>
         {error && (
           <div className="error-panel" role="alert" style={{ display: "flex", justifyContent: "space-between", gap: 12, alignItems: "center", flexWrap: "wrap" }}>
@@ -251,7 +349,9 @@ export default function RecipeSearchClient({ initialRecipes }: Props) {
         )}
         {!loading && !error && recipes.length > 0 && (
           <div className="recipe-grid">
-            {recipes.map(({ recipe }) => <RecipeCard key={recipe.id} recipe={recipe} />)}
+            {recipes.map((item) => item.type === "PANTRY"
+              ? <RecipeCard key={item.result.recipe.id} type="PANTRY" result={item.result} />
+              : <RecipeCard key={item.result.recipe.id} type="IR" result={item.result} />)}
           </div>
         )}
       </section>
