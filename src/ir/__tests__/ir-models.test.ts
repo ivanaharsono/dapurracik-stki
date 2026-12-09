@@ -173,4 +173,19 @@ describe("Orang 2 — IR Index Builder, Boolean, VSM (TF-IDF Cosine), and Okapi 
     expect(all.hits.length).toBe(all.totalMatched);
     expect(all.hits.length).toBeGreaterThan(10);
   });
+
+  it("treats quoted multi-word Boolean phrases as conjunction tokens, not exact positional phrases", () => {
+    const corpus = getSeedCorpusRecipes();
+    const index = buildInvertedIndex(corpus);
+    const phrase = searchBoolean(index, '"rice cooker" AND nasi', 0);
+    expect(phrase.normalizedExpression).toContain("AND");
+    expect(phrase.hits.length).toBeGreaterThan(0);
+  });
+
+  it("excludes recipes that actually contain an ingredient negated by Boolean NOT", () => {
+    const corpus = getSeedCorpusRecipes();
+    const index = buildInvertedIndex(corpus);
+    const res = searchBoolean(index, "kuah AND NOT santan", 0);
+    expect(res.hits.some((hit) => hit.recipe.ingredients.some((item) => item.slug === "santan"))).toBe(false);
+  });
 });

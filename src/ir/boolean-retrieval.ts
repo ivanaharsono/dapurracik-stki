@@ -232,6 +232,28 @@ function evaluateAst(node: BooleanAstNode, index: InvertedIndex): Set<string> {
       return current;
     }
     case "NOT":
+      if (node.operand.type === "TERM") {
+        const excluded = new Set<string>();
+        for (const docCode of index.allDocCodes) {
+          const recipe = index.recipesByDocCode.get(docCode);
+          if (!recipe) continue;
+          if (recipe.ingredients.length > 0) {
+            const isUsedAsIngredient = recipe.ingredients.some((ingredient) => {
+              if (node.operand.type !== "TERM") return false;
+              const slugsAndNames = `${ingredient.slug} ${ingredient.canonicalName}`.toLowerCase();
+              return node.operand.stems.some((stem) =>
+                stem.length >= 2 && slugsAndNames.includes(stem)
+              );
+            });
+            if (isUsedAsIngredient) excluded.add(docCode);
+          } else {
+            for (const stem of node.operand.stems) {
+              if (index.postings.get(stem)?.has(docCode)) excluded.add(docCode);
+            }
+          }
+        }
+        return complementPostings(index.allDocCodes, excluded);
+      }
       return complementPostings(index.allDocCodes, evaluateAst(node.operand, index));
     case "AND":
       return intersectPostings(

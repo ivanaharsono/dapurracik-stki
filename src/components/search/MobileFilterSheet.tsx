@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, type MouseEvent } from "react";
+import { useEffect, useRef, type MouseEvent } from "react";
 import { BUDGET_LABELS, DIETARY_LABELS, DURATION_LABELS, EQUIPMENT_LABELS } from "@/domain/types";
 
 export type RecipeSearchFilters = {
@@ -23,13 +23,37 @@ const equipmentOptions = Object.entries(EQUIPMENT_LABELS);
 const dietOptions = Object.entries(DIETARY_LABELS);
 
 export default function MobileFilterSheet({ open, filters, onChange, onClose, onApply }: Props) {
+  const dialogRef = useRef<HTMLElement>(null);
+
   useEffect(() => {
     if (!open) return;
+    const opener = document.activeElement as HTMLElement | null;
+    const dialog = dialogRef.current;
+    const focusable = dialog?.querySelector<HTMLElement>("button, input, select, [tabindex]:not([tabindex='-1'])");
+    focusable?.focus();
+
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") onClose();
+      if (event.key !== "Tab" || !dialog) return;
+      const elements = Array.from(dialog.querySelectorAll<HTMLElement>(
+        "button:not([disabled]), input:not([disabled]), select:not([disabled]), [tabindex]:not([tabindex='-1'])"
+      ));
+      if (elements.length === 0) return;
+      const first = elements[0];
+      const last = elements[elements.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
     };
     document.addEventListener("keydown", onKeyDown);
-    return () => document.removeEventListener("keydown", onKeyDown);
+    return () => {
+      document.removeEventListener("keydown", onKeyDown);
+      opener?.focus();
+    };
   }, [open, onClose]);
 
   if (!open) return null;
@@ -40,7 +64,7 @@ export default function MobileFilterSheet({ open, filters, onChange, onClose, on
 
   return (
     <div className="sheet-backdrop" role="presentation" onMouseDown={closeOnBackdrop}>
-      <section className="mobile-sheet" role="dialog" aria-modal="true" aria-labelledby="filter-title">
+      <section ref={dialogRef} className="mobile-sheet" role="dialog" aria-modal="true" aria-labelledby="filter-title">
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
           <h2 id="filter-title" style={{ margin: 0 }}>Filter resep</h2>
           <button className="secondary-button" type="button" onClick={onClose} aria-label="Tutup filter">Tutup</button>

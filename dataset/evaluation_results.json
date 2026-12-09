@@ -3450,9 +3450,9 @@
       "meanPrecisionAt5": 0.8667,
       "meanPrecisionAt10": 0.7333,
       "meanRecallAt10": 0.8714,
-      "map": 0.8574,
+      "map": 0.8649,
       "mrr": 0.8382,
-      "avgRetrievedCount": 10.4167,
+      "avgRetrievedCount": 10.5,
       "perQuery": [
         {
           "queryId": "Q01",
@@ -4385,8 +4385,8 @@
             },
             {
               "rank": 10,
-              "docCode": "DOC-030",
-              "title": "Nasi Udang Saus Tiram Rice Cooker",
+              "docCode": "DOC-047",
+              "title": "Sup Udang Bengkuang Bihun Kuah Bening",
               "score": 1,
               "isRelevant": true
             }
@@ -4394,9 +4394,9 @@
           "precisionAt5": 1,
           "precisionAt10": 1,
           "recallAt10": 0.9091,
-          "averagePrecision": 0.9091,
+          "averagePrecision": 1,
           "reciprocalRank": 1,
-          "totalRetrieved": 10
+          "totalRetrieved": 11
         },
         {
           "queryId": "Q12",
