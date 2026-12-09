@@ -1,38 +1,38 @@
-# DapurRacik — Starter Repo + Bagian Orang 1
+# DapurRacik
 
-Paket ini berisi **pondasi proyek + seluruh hasil kerja Orang 1** (Database PostgreSQL 16 + `pg_trgm`, Korpus 136 Resep `DOC-001..DOC-136`, ilustrasi SVG 4:3, ekspor JSON/CSV, dan Pipeline *Text Preprocessing* 5 Tahap) tanpa kode Orang 2 & Orang 3, sehingga teman kelompok bisa langsung melanjutkan bagian masing-masing.
+DapurRacik adalah website resep Nusantara mobile-first untuk mencari ide masakan dan menemukan resep berdasarkan bahan yang tersedia.
 
-Panduan lengkap PRD, `DESIGN.md`, kontrak API, dan prompt siap copas untuk Orang 2 & Orang 3 ada di **`MASTER_BLUEPRINT_DAPURRACIK.pdf`**.
+## Fitur
 
-## 1. Cara Upload ke Repo GitHub Baru (Orang 1)
+- Pencarian resep berdasarkan judul, bahan, dan kata kunci
+- Filter durasi, alat masak, diet, budget, bumbu dasar, dan bahan yang dihindari
+- Saran bahan pantry dengan autocomplete
+- Detail resep dengan Portion Scaler, checklist bahan tersimpan di browser, dan Cook Mode dengan beberapa timer
 
-1. Buat repo kosong baru di GitHub (contoh nama: `dapurracik-stki`, jangan centang *Add a README*).
-2. Extract file ZIP ini, buka terminal di dalam foldernya, lalu jalankan:
-
-```bash
-git init
-git add .
-git commit -m "feat(orang1): setup starter, postgres 136 recipes, pg_trgm & 5-stage preprocessing"
-git branch -M main
-git remote add origin https://github.com/<USERNAME_KAMU>/dapurracik-stki.git
-git push -u origin main
-```
-
-3. Undang 2 temanmu di **Settings -> Collaborators**.
-
-## 2. Cara Menjalankan Lokal & Verifikasi Orang 1
+## Menjalankan lokal
 
 ```bash
-cp .env.example .env
-npm install
+npm ci
+Copy-Item .env.example .env
 docker compose up -d
 npm run db:push
 npm run db:seed
-npm run typecheck
-npm test
+npm run dev
 ```
 
-## 3. Lanjutan untuk Orang 2 & Orang 3
+`.env.example` berisi URL PostgreSQL pengembangan yang sesuai dengan konfigurasi `docker-compose.yml`. Mesin pencari dapat memakai korpus seed sebagai fallback jika PostgreSQL belum tersedia.
 
-- **Orang 2:** `git clone` repo ini -> `git checkout -b feat/orang2-ir-api` -> upload `MASTER_BLUEPRINT_DAPURRACIK.pdf` ke AI -> copas **Prompt Orang 2** (halaman 9).
-- **Orang 3:** `git clone` repo ini -> `git checkout -b feat/orang3-ui-cookmode` -> upload `MASTER_BLUEPRINT_DAPURRACIK.pdf` ke AI -> copas **Prompt Orang 3** (halaman 10).
+## Validasi
+
+```bash
+npm run typecheck
+npm test
+npm run build
+```
+
+Test repository PostgreSQL memerlukan service dari Docker Compose beserta skema dan seed yang sudah diterapkan.
+
+## Rute utama
+
+- `/` untuk pencarian resep
+- `/resep/[slug]` untuk bahan, penskalaan porsi, langkah, dan Cook Mode
